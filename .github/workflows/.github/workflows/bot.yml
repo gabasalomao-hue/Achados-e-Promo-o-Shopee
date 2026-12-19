@@ -1,6 +1,6 @@
 name: Achados e Promocoes
 
-on:
+"on":
   workflow_dispatch:
   push:
   schedule:
