@@ -3,32 +3,10 @@ name: Achados e Promocoes
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0,30 * * * *"
 
 jobs:
-  executar-bot:
+  teste:
     runs-on: ubuntu-latest
-
-    permissions:
-      contents: write
-
     steps:
-      - name: Baixar repositorio
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
-      - name: Executar bot
-        run: python bot.py
-
-      - name: Salvar produtos publicados
-        run: |
-          git config user.name "Achados e Promocoes"
-          git config user.email "actions@github.com"
-          git add produtos_publicados.json
-          git diff --cached --quiet || git commit -m "Atualizar ofertas publicadas"
-          git push
+      - name: Testar GitHub Actions
+        run: echo "Achados e Promocoes funcionando!"
