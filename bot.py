@@ -1,6 +1,5 @@
 
 import json
-import os
 from pathlib import Path
 
 ARQUIVO = Path("produtos_publicados.json")
@@ -8,7 +7,11 @@ ARQUIVO = Path("produtos_publicados.json")
 
 def carregar_publicados():
     if ARQUIVO.exists():
-        return json.loads(ARQUIVO.read_text(encoding="utf-8"))
+        try:
+            return json.loads(ARQUIVO.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            return []
+
     return []
 
 
@@ -20,22 +23,25 @@ def salvar_publicados(produtos):
 
 
 def criar_oferta(produto):
-    return f"""
-🔥 ACHADOS E PROMOÇÕES 🔥
-
-🛍️ {produto['nome']}
-
-💰 De: R$ {produto['preco_antigo']}
-🔥 Por: R$ {produto['preco_atual']}
-
-🛒 GARANTA O SEU:
-{produto['link']}
-
-⚠️ Preço e disponibilidade podem mudar.
-"""
+    return (
+        f"🔥 ACHADOS E PROMOÇÕES 🔥\n\n"
+        f"🛍️ {produto['nome']}\n\n"
+        f"💰 De: R$ {produto['preco_antigo']}\n"
+        f"🔥 Por: R$ {produto['preco_atual']}\n\n"
+        f"🛒 GARANTA O SEU:\n"
+        f"{produto['link']}\n\n"
+        f"⚠️ Preço e disponibilidade podem mudar."
+    )
 
 
 def registrar_oferta(produto):
+    campos = ["id", "nome", "preco_antigo",
+              "preco_atual", "link"]
+
+    if not all(produto.get(campo) for campo in campos):
+        print("Erro: dados incompletos.")
+        return
+
     publicados = carregar_publicados()
 
     if produto["id"] in publicados:
@@ -43,10 +49,12 @@ def registrar_oferta(produto):
         return
 
     mensagem = criar_oferta(produto)
-    print(mensagem)
+    print("\n" + mensagem)
 
     publicados.append(produto["id"])
     salvar_publicados(publicados)
+
+    print("\nOferta registrada com sucesso!")
 
 
 if __name__ == "__main__":
