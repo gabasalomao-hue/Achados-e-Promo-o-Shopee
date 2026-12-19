@@ -1,0 +1,11 @@
+name: Achados e Promocoes
+
+on:
+  workflow_dispatch:
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Testar GitHub Actions
+        run: echo "Achados e Promocoes funcionando!"
