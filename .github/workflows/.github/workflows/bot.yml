@@ -1,9 +1,9 @@
 name: Achados e Promocoes
 
 on:
-workflow_dispatch:
-push:
-schedule:
+  workflow_dispatch:
+  push:
+  schedule:
     - cron: "*/30 * * * *"
 
 jobs:
