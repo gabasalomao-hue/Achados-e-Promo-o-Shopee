@@ -25,3 +25,4 @@ jobs:
 
       - name: Executar bot
         run: python bot.py
+        # teste de ativacao do workflow
