@@ -6,7 +6,8 @@ on:
     branches:
       - main
   schedule:
-    - cron: "*/15 * * * *"
+    # Horarios UTC fora do inicio da hora para reduzir atrasos do GitHub.
+    - cron: "7,22,37,52 * * * *"
 
 permissions:
   contents: write
