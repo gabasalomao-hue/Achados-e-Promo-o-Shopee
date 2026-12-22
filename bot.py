@@ -125,25 +125,45 @@ def main():
             "em Settings > Secrets and variables > Actions."
         )
 
-    # Alterna a página a cada intervalo de 15 minutos (páginas 1 a 5).
-    pagina = (int(time.time() // 900) % 5) + 1
-    print(f"Consultando a página {pagina} de ofertas da Shopee...")
-    result = shopee_request(
-        QUERY, {"listType": 0, "sortType": 2, "page": pagina, "limit": 10}
-    )
-    connection = result.get("data", {}).get("productOfferV2")
-    if connection is None:
-        raise RuntimeError("A resposta não trouxe data.productOfferV2.")
-
-    products = connection.get("nodes") or []
-    if not products and pagina != 1:
-        print("Página sem produtos; tentando a primeira página como alternativa.")
+    # Busca varias paginas em cada execucao para renovar a vitrine,
+    # em vez de trocar apenas uma pagina por vez.
+    produtos_por_id = {}
+    paginas_consultadas = []
+    for pagina in range(1, 6):
+        print(f"Consultando a página {pagina} de ofertas da Shopee...")
         result = shopee_request(
-            QUERY, {"listType": 0, "sortType": 2, "page": 1, "limit": 10}
+            QUERY, {"listType": 0, "sortType": 2, "page": pagina, "limit": 10}
         )
-        connection = result.get("data", {}).get("productOfferV2") or {}
-        products = connection.get("nodes") or []
-        pagina = 1
+        connection = result.get("data", {}).get("productOfferV2")
+        if connection is None:
+            raise RuntimeError(
+                f"A resposta da Shopee não trouxe productOfferV2 na página {pagina}."
+            )
+        products_page = connection.get("nodes") or []
+        page_info = connection.get("pageInfo") or {}
+        paginas_consultadas.append(pagina)
+        for produto in products_page:
+            item_id = str(produto.get("itemId") or "")
+            if item_id:
+                produtos_por_id[item_id] = produto
+        print(
+            f"Página {pagina}: {len(products_page)} produto(s); "
+            f"hasNextPage={page_info.get('hasNextPage')}."
+        )
+        if not page_info.get("hasNextPage", True):
+            break
+        if not products_page:
+            break
+
+    products = list(produtos_por_id.values())
+    if not products:
+        raise RuntimeError(
+            "A Shopee não retornou produtos; os arquivos anteriores foram preservados."
+        )
+    print(
+        f"Busca concluída: {len(products)} produtos únicos em "
+        f"{len(paginas_consultadas)} página(s)."
+    )
 
     ofertas = []
     mensagens = []
@@ -183,7 +203,7 @@ def main():
 
     dados_site = {
         "atualizado_em": datetime.now(timezone.utc).isoformat(),
-        "pagina_consultada": pagina,
+        "paginas_consultadas": paginas_consultadas,
         "total": len(ofertas),
         "produtos": ofertas,
     }
