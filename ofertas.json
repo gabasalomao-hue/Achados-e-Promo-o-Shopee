@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T23:09:09.472037+00:00",
+  "atualizado_em": "2026-12-22T23:36:20.221933+00:00",
   "paginas_consultadas": [
     1,
     2,
@@ -27,6 +27,18 @@
       "vendas": 2337
     },
     {
+      "id": "23598844056",
+      "nome": "Organizador de Maquiagem Giratório – Suporte Multiuso 2/3 Andares p/ Cosméticos e Perfumes",
+      "preco": "43.9",
+      "preco_maximo": "60.99",
+      "desconto": 45,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfv92cecwnpg7d",
+      "link": "https://s.shopee.com.br/2BHQhBYh6W",
+      "loja": "DeinShop",
+      "avaliacao": "4.9",
+      "vendas": 4705
+    },
+    {
       "id": "19899320839",
       "nome": "Pijama Baby Doll Sensual Top Doll Curtinho Sensual Confortável Sem Bojo Completo Oferta Envio 24H",
       "preco": "29.99",
@@ -37,6 +49,18 @@
       "loja": "Carioca Fit",
       "avaliacao": "4.8",
       "vendas": 1238
+    },
+    {
+      "id": "22094301885",
+      "nome": "Macaquinho Fitness Alcinha Costas Abertas Zero Transparencia",
+      "preco": "29.99",
+      "preco_maximo": "29.99",
+      "desconto": 87,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mmj2atq4ltdz52",
+      "link": "https://s.shopee.com.br/8AYdqDBqvf",
+      "loja": "kaizen Fitness",
+      "avaliacao": "4.8",
+      "vendas": 137
     },
     {
       "id": "58268863717",
@@ -51,6 +75,18 @@
       "vendas": 2029
     },
     {
+      "id": "19698293215",
+      "nome": "Progressiva Pink Plus 5D Profissional -  Liso 100% Perfeito, Brilho Espelhado & Sem Frizz",
+      "preco": "27.9",
+      "preco_maximo": "49.9",
+      "desconto": 58,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mntf3opodkap42",
+      "link": "https://s.shopee.com.br/4qIBs5WrQq",
+      "loja": "CHICABONITA_1",
+      "avaliacao": "4.8",
+      "vendas": 740
+    },
+    {
       "id": "22893963394",
       "nome": "Camisa Polo Paris de Manga Curta Masculina, Casual",
       "preco": "49.5",
@@ -61,6 +97,18 @@
       "loja": "La Belle Shop",
       "avaliacao": "4.9",
       "vendas": 1211
+    },
+    {
+      "id": "58207999914",
+      "nome": "Escova Modeladora Térmica Profissional Display Digital Bivolt 230°C Com Cerdas Protetoras",
+      "preco": "78.88",
+      "preco_maximo": "79.99",
+      "desconto": 39,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261y-mmhz7kfues5e0f",
+      "link": "https://s.shopee.com.br/8Ks42WBDae",
+      "loja": "SHR STORE",
+      "avaliacao": "4.6",
+      "vendas": 2342
     },
     {
       "id": "22098878065",
@@ -75,6 +123,18 @@
       "vendas": 6613
     },
     {
+      "id": "18397753575",
+      "nome": "Cinto Unissex De Cintura Decorado Com Lantejoulas Prata Estilo Punk",
+      "preco": "19.98",
+      "preco_maximo": "29.99",
+      "desconto": 60,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mlnklo7aiy9y01",
+      "link": "https://s.shopee.com.br/6L6zZqcKDu",
+      "loja": "RC - CINTOS E ACESSÓRIOS",
+      "avaliacao": "4.9",
+      "vendas": 302
+    },
+    {
       "id": "22499247158",
       "nome": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
       "preco": "32.99",
@@ -85,6 +145,18 @@
       "loja": "SHR ELETRONICOS",
       "avaliacao": "4.6",
       "vendas": 1649
+    },
+    {
+      "id": "23694320879",
+      "nome": "Chinelo Asuna Super Confortável Nuvem Masculino Antiderrapante Nova Moda 2025",
+      "preco": "51.9",
+      "preco_maximo": "51.9",
+      "desconto": 26,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhd3gtgx6o322",
+      "link": "https://s.shopee.com.br/5LESO0g8Fc",
+      "loja": "ENCAST 04",
+      "avaliacao": "4.7",
+      "vendas": 2936
     },
     {
       "id": "23893703937",
@@ -99,6 +171,18 @@
       "vendas": 1450
     },
     {
+      "id": "46555441248",
+      "nome": "Óculos de Sol Espotivo Premium Edição Limitada Baixa Pace Ciclismo Corrida VerãoTendencia uv400",
+      "preco": "74.99",
+      "preco_maximo": "74.99",
+      "desconto": 63,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mn5w0chbbvnk63",
+      "link": "https://s.shopee.com.br/5qAiyveEEl",
+      "loja": "Fortuna Sunglasses",
+      "avaliacao": "4.9",
+      "vendas": 116
+    },
+    {
       "id": "23698786124",
       "nome": "Garrafa Inox Térmica Com Capinha Protetora De Silicone Antiderrapante",
       "preco": "32.99",
@@ -109,6 +193,18 @@
       "loja": "XQW - ELETRÔNICOS E VARIEDADES",
       "avaliacao": "4.8",
       "vendas": 269
+    },
+    {
+      "id": "23394195247",
+      "nome": "Camisa Polo Angelical Seraphim de Manga Curta Masculina, Casual",
+      "preco": "49.5",
+      "preco_maximo": "49.5",
+      "desconto": 45,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbpllfpoc9jtb6",
+      "link": "https://s.shopee.com.br/40j4sYW2sR",
+      "loja": "La Belle Shop",
+      "avaliacao": "4.8",
+      "vendas": 407
     },
     {
       "id": "23193689334",
@@ -123,6 +219,18 @@
       "vendas": 141
     },
     {
+      "id": "23197974712",
+      "nome": "Espremedor Elétrico Laranja Limão Frutas Fazer Sucos Recarregável usb",
+      "preco": "61.97",
+      "preco_maximo": "61.97",
+      "desconto": 53,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mwasny4xrv9q8b",
+      "link": "https://s.shopee.com.br/40j4sYa27d",
+      "loja": "SZFG1.br",
+      "avaliacao": "4.6",
+      "vendas": 336
+    },
+    {
       "id": "22293667458",
       "nome": "Kit calças jeans masculina skinny com elastano original direto da fabrica NF",
       "preco": "135.99",
@@ -133,6 +241,18 @@
       "loja": "Omg Denim",
       "avaliacao": "4.9",
       "vendas": 388
+    },
+    {
+      "id": "58262972685",
+      "nome": "Massageador de Pescoço e Ombros Portátil 3D Com Calor Relaxante Massagem Profunda",
+      "preco": "103.99",
+      "preco_maximo": "103.99",
+      "desconto": 45,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mps6km6k5xc1fc",
+      "link": "https://s.shopee.com.br/2LaqtUY3lb",
+      "loja": "XQW - ELETRÔNICOS E VARIEDADES",
+      "avaliacao": "4.9",
+      "vendas": 266
     },
     {
       "id": "49711290393",
@@ -147,6 +267,18 @@
       "vendas": 212
     },
     {
+      "id": "58250285524",
+      "nome": "Camiseta camisa  Personalizada Cortez Bomba 100%algodão",
+      "preco": "29.95",
+      "preco_maximo": "29.95",
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821g9-mgmjlet391qh60",
+      "link": "https://s.shopee.com.br/8AYdlDn0sQ",
+      "loja": "black_storee",
+      "avaliacao": "4.8",
+      "vendas": 167
+    },
+    {
       "id": "18298022046",
       "nome": "Kit 20 Potes Herméticos 2,3litros 1,1litro 480ml Organização",
       "preco": "204.54",
@@ -157,6 +289,18 @@
       "loja": "eKing commerce",
       "avaliacao": "4.9",
       "vendas": 1234
+    },
+    {
+      "id": "53859591142",
+      "nome": "Vintage Y2k Rasgado Jeans Feminino Harajuku Impressão Cinza Baggy Angustiado Denim Calças Hip Hop Grunge Streetwear Larg",
+      "preco": "150",
+      "preco_maximo": "155",
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-820ol-mnktnekz2802e5",
+      "link": "https://s.shopee.com.br/W9Cd9ovMt",
+      "loja": "yiduokeji.br",
+      "avaliacao": "4.8",
+      "vendas": 140
     },
     {
       "id": "18597636474",
@@ -171,6 +315,18 @@
       "vendas": 154
     },
     {
+      "id": "20798031398",
+      "nome": "Vestido Feminino Curto Rodado Camponesa Alcinha Estampado com  Bojo e Forro  Regulável",
+      "preco": "57.72",
+      "preco_maximo": "57.72",
+      "desconto": 22,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhkgczey3h8h38",
+      "link": "https://s.shopee.com.br/3B9xt1ZHqb",
+      "loja": "Yudis Modas",
+      "avaliacao": "4.8",
+      "vendas": 787
+    },
+    {
       "id": "18497998318",
       "nome": "Calça jeans preta masculina skinny linha premium envio promoção NF",
       "preco": "64.99",
@@ -181,6 +337,18 @@
       "loja": "Denim importacao",
       "avaliacao": "4.8",
       "vendas": 766
+    },
+    {
+      "id": "58253630570",
+      "nome": "Kit Conjunto Masculina Dry Fit Camisa + Bermuda Academy Training",
+      "preco": "68",
+      "preco_maximo": "68",
+      "desconto": 32,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjov1cuh05c344",
+      "link": "https://s.shopee.com.br/1BOtVLpYvU",
+      "loja": "VIDADroopStore",
+      "avaliacao": "4.8",
+      "vendas": 276
     },
     {
       "id": "22599361177",
@@ -195,6 +363,18 @@
       "vendas": 415
     },
     {
+      "id": "18698093887",
+      "nome": "ZERO FRIZZ Kit Noite Pefeita | 1 Touca dupla face + 1 Fronha + 2 xuxinhas, escolha sua cor preferida",
+      "preco": "29",
+      "preco_maximo": "29.9",
+      "desconto": 66,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7dt4fvfccp648",
+      "link": "https://s.shopee.com.br/4VfLTTY86k",
+      "loja": "Zero Frizz",
+      "avaliacao": "4.9",
+      "vendas": 18
+    },
+    {
       "id": "23998117702",
       "nome": "Escova Elétrica Rotativa Para Limpeza 5 em 1 Sem Fio Recarregável Multiuso",
       "preco": "34.99",
@@ -205,6 +385,18 @@
       "loja": "XQW - ELETRÔNICOS E VARIEDADES",
       "avaliacao": "4.8",
       "vendas": 60
+    },
+    {
+      "id": "58250090531",
+      "nome": "Vestido Feminino Longo Com Fivela Elegante Festa Balada Moda Premium",
+      "preco": "59.9",
+      "preco_maximo": "59.9",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgd11bf8wx6s0d",
+      "link": "https://s.shopee.com.br/3LTO5KYeVi",
+      "loja": "yamimmodas123",
+      "avaliacao": "4.8",
+      "vendas": 1432
     },
     {
       "id": "24298196846",
@@ -219,6 +411,18 @@
       "vendas": 41
     },
     {
+      "id": "50166029331",
+      "nome": "Tênis de Corrida Ultraleves Profissionais com Placa de Carbono na Sola Completa para Maratona, Masculinos e Femininos SO",
+      "preco": "82.98",
+      "preco_maximo": "113.8",
+      "desconto": 51,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259r-mrw7mkckgu0xad",
+      "link": "https://s.shopee.com.br/1gLA1HBl6d",
+      "loja": "Loja de alta qualidade NO16",
+      "avaliacao": "4.9",
+      "vendas": 33
+    },
+    {
       "id": "47816793229",
       "nome": "Regata Top/cropped  Femenina Canelada Moda Gringa Gym Lisa",
       "preco": "18.9",
@@ -229,6 +433,18 @@
       "loja": "LBO Confecções",
       "avaliacao": "4.9",
       "vendas": 42
+    },
+    {
+      "id": "22794677938",
+      "nome": "BERMUDA JEANS MASCULINA ESTILO JOGADOR PREMIUM ORIGINAL TRADICINAL CURTA LUXO E EXCLUISIVIDADE",
+      "preco": "87.2",
+      "preco_maximo": "87.2",
+      "desconto": 3,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-misqkwksvqir68",
+      "link": "https://s.shopee.com.br/6AnZNXcxYr",
+      "loja": "Sultana Fashion",
+      "avaliacao": "4.9",
+      "vendas": 691
     },
     {
       "id": "26095727849",
@@ -243,6 +459,18 @@
       "vendas": 68
     },
     {
+      "id": "42325776617",
+      "nome": "Espelho Grande Orgânico de Corpo Inteiro com Led 170x70cm Espelho com Luz Indireta Quente ou Fria",
+      "preco": "309.9",
+      "preco_maximo": "309.9",
+      "desconto": 33,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfy2qheuud516e",
+      "link": "https://s.shopee.com.br/2BHQhBlkta",
+      "loja": "Rei dos Vidros",
+      "avaliacao": "4.8",
+      "vendas": 98
+    },
+    {
       "id": "23799421101",
       "nome": "Chinelo Nuvem Slide Antiestresse Confortável Em Eva Unissex Lançamento",
       "preco": "52.37",
@@ -253,6 +481,18 @@
       "loja": "Solado Urbano",
       "avaliacao": "4.9",
       "vendas": 272
+    },
+    {
+      "id": "22493675780",
+      "nome": "Calça jeans Masculina Estilo jogador X.O Original",
+      "preco": "159.71",
+      "preco_maximo": "159.71",
+      "desconto": 6,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820ll-mwrin8mmqfpf19",
+      "link": "https://s.shopee.com.br/A00Hwag29r",
+      "loja": "Exclusiva  Looks",
+      "avaliacao": "4.9",
+      "vendas": 355
     },
     {
       "id": "58207000628",
@@ -267,6 +507,18 @@
       "vendas": 299
     },
     {
+      "id": "50900788936",
+      "nome": "2 Peças/Conjunto Primavera Outono Feminino Doce Renda Emenda Tiras Top + Cintura Alta Jk Saia Plissada",
+      "preco": "132",
+      "preco_maximo": "132",
+      "desconto": 45,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-821d0-mgncxb3x3ea046",
+      "link": "https://s.shopee.com.br/4B2V4rVPXS",
+      "loja": "SHLNLI02.br",
+      "avaliacao": "4.9",
+      "vendas": 25
+    },
+    {
       "id": "47458046724",
       "nome": "Bermuda Baggy Jeans Masculina Balão Streetwear Oversized",
       "preco": "78.8",
@@ -277,6 +529,18 @@
       "loja": "Estore mtk",
       "avaliacao": "4.8",
       "vendas": 601
+    },
+    {
+      "id": "58213030907",
+      "nome": "Massageador de Pescoço e Ombros Portátil 3D Com Calor Relaxante Massagem Profunda",
+      "preco": "103.99",
+      "preco_maximo": "103.99",
+      "desconto": 45,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gt-mptej6ldo83x5d",
+      "link": "https://s.shopee.com.br/AAJi8tfOos",
+      "loja": "SHR ELETRONICOS",
+      "avaliacao": "4.9",
+      "vendas": 22
     },
     {
       "id": "23998717283",
@@ -291,6 +555,18 @@
       "vendas": 107
     },
     {
+      "id": "58213233379",
+      "nome": "Caneca Xícara Personalizada Copo GTA 325ml | | Gamer | Presente para Fãs de Grand Theft Auto",
+      "preco": "29.99",
+      "preco_maximo": "55.9",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mpwueir89x4w63",
+      "link": "https://s.shopee.com.br/1CvlFGHdf",
+      "loja": "fortizcreative",
+      "avaliacao": "4.9",
+      "vendas": 398
+    },
+    {
       "id": "19899452488",
       "nome": "kit calças jeans masculina skinny com LYCRA elastano original promoção NF",
       "preco": "59.99",
@@ -301,6 +577,18 @@
       "loja": "Omg Denim",
       "avaliacao": "4.8",
       "vendas": 181
+    },
+    {
+      "id": "49307605351",
+      "nome": "Tenis Masculino Casual Esportivo Academia Street Urban Leve Treino Confortavel Moderno",
+      "preco": "99.52",
+      "preco_maximo": "99.52",
+      "desconto": 17,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261n-mm6bes7z60oyf6",
+      "link": "https://s.shopee.com.br/AUwYXVe88u",
+      "loja": "Oldsen Oficial",
+      "avaliacao": "4.8",
+      "vendas": 153
     },
     {
       "id": "58266208335",
@@ -315,304 +603,16 @@
       "vendas": 33
     },
     {
-      "id": "23998930973",
-      "nome": "Camiseta Oversized 93 Streetwear Estilosa Confortavel Basquete Casual Moda Gringa",
-      "preco": "59.99",
-      "preco_maximo": "59.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf8rxf362zus02",
-      "link": "https://s.shopee.com.br/6VQPr9QW34",
-      "loja": "Skin.privat",
-      "avaliacao": "4.8",
-      "vendas": 330
-    },
-    {
-      "id": "58216040836",
-      "nome": "kit 3 Camisetao Los Angeles Unissex 100 Algodao Manga Curta Estampada Casual Gringa Rua LA",
-      "preco": "88.11",
-      "preco_maximo": "88.11",
-      "desconto": 2,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259j-mrstqbpin6rp2a",
-      "link": "https://s.shopee.com.br/BWMJVtMxG",
-      "loja": "BETSS OFICIAL",
-      "avaliacao": "4.9",
-      "vendas": 209
-    },
-    {
-      "id": "58209167157",
-      "nome": "Calça jeans Masculina Estilo jogador X.O Original",
-      "preco": "159.71",
-      "preco_maximo": "159.71",
-      "desconto": 6,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lo-mwripsryr5s101",
-      "link": "https://s.shopee.com.br/1LiJcfD1mX",
-      "loja": "Exxclusiva Looks 2",
-      "avaliacao": "4.9",
-      "vendas": 151
-    },
-    {
-      "id": "22998819222",
-      "nome": "Garrafa Inox Térmica Com Capinha Protetora De Silicone Antiderrapante",
-      "preco": "32.99",
-      "preco_maximo": "48.99",
-      "desconto": 35,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mt00jk3e0eme7b",
-      "link": "https://s.shopee.com.br/80FDYuneDP",
-      "loja": "SHR ELETRONICOS",
-      "avaliacao": "4.5",
-      "vendas": 47
-    },
-    {
-      "id": "47563542456",
-      "nome": "Conjunto de 2 Peças de Camisola e Roupão de Cetim com Renda e Gaze, Elegante e Sexy para Mulheres IEBB",
-      "preco": "89.96",
-      "preco_maximo": "89.96",
-      "desconto": 43,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259b-mqcj7sb2a5fl11",
-      "link": "https://s.shopee.com.br/6L6zeqR9O3",
-      "loja": "Loja de alta qualidade NO16",
-      "avaliacao": "4.8",
-      "vendas": 13
-    },
-    {
-      "id": "58260724416",
-      "nome": "Camisa Básica Milestone Unissex em 100% Algodão",
-      "preco": "50.9",
-      "preco_maximo": "50.9",
-      "desconto": 15,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mo9l82ngz8xv2c",
-      "link": "https://s.shopee.com.br/9pgrkHgfUq",
-      "loja": "glorifini´s",
-      "avaliacao": "4.8",
-      "vendas": 74
-    },
-    {
-      "id": "58257663723",
-      "nome": "[Camiseta Premium em Algodão Puro]SISI Y2K Retro Camiseta Texto Impresso Padrão Harajuku High Street Trendy Manga Curta",
-      "preco": "52.92",
-      "preco_maximo": "63.58",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825zy-mm9uzryx5nno56",
-      "link": "https://s.shopee.com.br/LpmQqpYhq",
-      "loja": "SiSi oficial shop",
-      "avaliacao": "4.9",
-      "vendas": 134
-    },
-    {
-      "id": "22193969823",
-      "nome": "Calça Kenz Jeans Baggy Dragon Estonado",
-      "preco": "149",
-      "preco_maximo": "149",
-      "desconto": 29,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mnx0liupatc05b",
-      "link": "https://s.shopee.com.br/5Av1ujwc9g",
-      "loja": "Lojacn.oficial",
-      "avaliacao": "4.9",
-      "vendas": 16
-    },
-    {
-      "id": "22994305311",
-      "nome": "Boné masculino listrado nova edição premium aba curva envio imediato",
-      "preco": "55.5",
-      "preco_maximo": "55.5",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md9mpwehwgfmd0",
-      "link": "https://s.shopee.com.br/3VmoHdXwtO",
-      "loja": "SOARES VARIEDADES E CIA",
-      "avaliacao": "4.9",
-      "vendas": 105
-    },
-    {
-      "id": "19197999716",
-      "nome": "Camiseta Masculina Made In Italy Casual Camisa Algodão Premium",
-      "preco": "22.46",
-      "preco_maximo": "31.46",
-      "desconto": 55,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4b4ttdair0h3e",
-      "link": "https://s.shopee.com.br/9V41LfhwAo",
-      "loja": "Latzi",
-      "avaliacao": "4.6",
-      "vendas": 4
-    },
-    {
-      "id": "23498831622",
-      "nome": "Jaqueta Corta Vento Impermeável Estilo Motociclista – proteção contra chuva e vento, capuz removivel",
-      "preco": "163.16",
-      "preco_maximo": "163.16",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mn2xps8umi9wf8",
-      "link": "https://s.shopee.com.br/4qIBW7xspe",
-      "loja": "ks store25",
-      "avaliacao": "4.8",
-      "vendas": 107
-    },
-    {
-      "id": "23394649924",
-      "nome": "VESTIDO INDIANO LONGO -LENÇO TAMANHO UNICO COSTA NUA\\FASHION \\TENDENCIA",
-      "preco": "69.9",
-      "preco_maximo": "79.9",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mttvgawfda8114",
-      "link": "https://s.shopee.com.br/60U9BEdato",
-      "loja": "Sultana Fashion",
-      "avaliacao": "4.9",
-      "vendas": 79
-    },
-    {
-      "id": "23099191722",
-      "nome": "Óculos Esportivo Race Ciclismo Corrida Futevolei Unissex UV400",
-      "preco": "59.99",
-      "preco_maximo": "59.99",
-      "desconto": 54,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mm7r5qryoiyvb8",
-      "link": "https://s.shopee.com.br/7pvnMbWcB5",
-      "loja": "Fortuna Sunglasses",
-      "avaliacao": "4.9",
-      "vendas": 1
-    },
-    {
-      "id": "23695175508",
-      "nome": "Conjunto Camiseta Mais Bermuda Algodao Estampado em DTF Kit Hype Estilo Gringo: Camiseta + Short Floral",
-      "preco": "99.9",
-      "preco_maximo": "99.9",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mszkk1adekg780",
-      "link": "https://s.shopee.com.br/2LaqtUl7Yb",
-      "loja": "Gael_Shop ",
-      "avaliacao": "4.6",
-      "vendas": 113
-    },
-    {
-      "id": "58252255910",
-      "nome": "Calça Baggy balao jeans preto estonado cinza marmorizado cruz sowculture y2k skate street",
-      "preco": "131.99",
-      "preco_maximo": "144.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-muf9w2gsiayrf8",
-      "link": "https://s.shopee.com.br/3B9xt1ZDZM",
-      "loja": "Loja Sow Culture",
-      "avaliacao": "4.9",
-      "vendas": 39
-    },
-    {
-      "id": "23799275252",
-      "nome": "Cropped Feminino Blusa Blusinha Com Bojo Elegante",
-      "preco": "64.99",
-      "preco_maximo": "64.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjcrzq7gpeyu8c",
-      "link": "https://s.shopee.com.br/115TE4n1Lu",
-      "loja": "EPICO BH",
-      "avaliacao": "4.7",
-      "vendas": 39
-    },
-    {
-      "id": "58207132818",
-      "nome": "Calça balão Noli Baggy Jeans Masculino Estilo Casual Com Corte Largo e Tecido Denim Qualidade Superior, Bag, Balão",
-      "preco": "150",
-      "preco_maximo": "158.95",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mq8fjdyaptkyf9",
-      "link": "https://s.shopee.com.br/20y0UsZKRV",
-      "loja": "FASHIONAURA_OFC",
-      "avaliacao": "4.7",
-      "vendas": 35
-    },
-    {
-      "id": "9130910467",
-      "nome": "Aliança Anel par Sol e Lua prata 925 com caixinha de veludo",
-      "preco": "19.99",
-      "preco_maximo": "50",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mrzwz07t4z5zf9",
-      "link": "https://s.shopee.com.br/W9Ci7s6HI",
-      "loja": "PRATELEIRA BRASIL",
-      "avaliacao": "4.7",
-      "vendas": 33
-    },
-    {
-      "id": "21397978340",
-      "nome": "KIT Calças  jeans masculina  skinny  com elastano linha premium variações NF",
-      "preco": "195.99",
-      "preco_maximo": "195.99",
-      "desconto": 11,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2a7oq4pct4h93",
-      "link": "https://s.shopee.com.br/3VmoHdY1Al",
-      "loja": "DENIM&CO.",
-      "avaliacao": "4.8",
-      "vendas": 9
-    },
-    {
-      "id": "23998881508",
-      "nome": "Calça ou Moleton Top-tier Edition Alcatraz – Material De Algodão Puro Estilo Hip-Hop , Moletom Esportivo Com Capuz E Cal",
-      "preco": "99.9",
-      "preco_maximo": "99.9",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7repv-m2fp69a9i30c87",
-      "link": "https://s.shopee.com.br/8VBUEpAaFh",
-      "loja": "LBC_IMPORTADOS_STORY",
-      "avaliacao": "4.5",
-      "vendas": 15
-    },
-    {
-      "id": "23493860382",
-      "nome": "\"Moletom Spider 555 com Capuz - Estilo Europeu e Americano! Suéter Outono/Inverno Inspirado no Hip-Hop de Young Thug\"",
-      "preco": "104",
-      "preco_maximo": "109",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4c-m7zg1e6vc07pfb",
-      "link": "https://s.shopee.com.br/4B2V4rZOme",
-      "loja": "LBC_IMPORTADOS_STORY",
-      "avaliacao": "4.7",
-      "vendas": 6
-    },
-    {
-      "id": "48511089987",
-      "nome": "Short Feminino Fitness Cintura Alta com Efeito Levanta Bumbum",
-      "preco": "36.99",
-      "preco_maximo": "36.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-moj38e1m0xkzc1",
-      "link": "https://s.shopee.com.br/1Cw2EqpNk",
-      "loja": "Monte Sião Negocios",
-      "avaliacao": "4.9",
-      "vendas": 1
-    },
-    {
-      "id": "46054420959",
-      "nome": "Nova Profissional Placa De Carbono Tênis De Corrida Maratona Moda Sapatos Para Homens E Mulheres 33-44",
-      "preco": "268.69",
-      "preco_maximo": "298.69",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82619-mja88ihucume5a",
-      "link": "https://s.shopee.com.br/1LiJheovaN",
-      "loja": "MOISTMOIST",
-      "avaliacao": "4.9",
-      "vendas": 0
-    },
-    {
-      "id": "23499169579",
-      "nome": "Kit 3 Blusinhas Cropped Manga Curta Algodão Ribana Canelada Gola Redonda",
-      "preco": "39.9",
-      "preco_maximo": "39.9",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhc2r3bnhngndc",
-      "link": "https://s.shopee.com.br/1gLA1IkTzy",
-      "loja": "Vista UZ",
-      "avaliacao": "4.5",
-      "vendas": 0
-    },
-    {
-      "id": "58257206824",
-      "nome": "Óleo Essencial Marroquino SlowSunday, Para Cuidados com os Cabelos - 30ml",
-      "preco": "55",
-      "preco_maximo": "55",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mm0a4m15kv7k8e",
-      "link": "https://s.shopee.com.br/W9CMAENci",
-      "loja": "MAURICIO VARIEDADES",
-      "avaliacao": "0",
-      "vendas": 0
+      "id": "43277835327",
+      "nome": "Manto Flamengo Masculina Jogo 1 Adidas 2026",
+      "preco": "349.99",
+      "preco_maximo": "349.99",
+      "desconto": 22,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mmufwtbgmltu4d",
+      "link": "https://s.shopee.com.br/2qX7UPaUFK",
+      "loja": "Loja Oficial do Flamengo",
+      "avaliacao": "5",
+      "vendas": 58
     }
   ]
 }
