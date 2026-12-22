@@ -32,11 +32,11 @@ jobs:
           SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
         run: python bot.py
 
-      - name: Atualizar arquivo publico de ofertas
+      - name: Atualizar arquivos publicos de ofertas
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add ofertas_prontas.txt
+          git add ofertas_prontas.txt ofertas.json
           if git diff --cached --quiet; then
             echo "As ofertas não mudaram; nenhum commit necessário."
           else
@@ -44,9 +44,11 @@ jobs:
             git push
           fi
 
-      - name: Guardar mensagens preparadas
+      - name: Guardar arquivos de ofertas
         uses: actions/upload-artifact@v4
         with:
           name: ofertas-shopee
-          path: ofertas_prontas.txt
+          path: |
+            ofertas_prontas.txt
+            ofertas.json
           retention-days: 3
