@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achados e Promoções</title>
+<style>
+:root{color-scheme:light dark}body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:20px;line-height:1.45}
+h1{font-size:1.5rem}.muted{opacity:.7}.offer{border:1px solid #8886;border-radius:14px;padding:16px;margin:14px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+button{border:0;border-radius:10px;padding:12px 16px;font-weight:700;cursor:pointer}
+</style>
+</head>
+<body>
+<h1>🔥 Achados e Promoções</h1>
+<p class="muted">Ofertas da Shopee preparadas automaticamente. Confira preço e disponibilidade antes de publicar.</p>
+<p id="status">Carregando ofertas…</p>
+<div id="offers"></div>
+<script>
+const source='https://raw.githubusercontent.com/gabasalomao-hue/Achados-e-Promo-o-Shopee/main/ofertas_prontas.txt';
+async function load(){
+ const status=document.getElementById('status'), root=document.getElementById('offers');
+ try{
+  const response=await fetch(source+'?t='+Date.now(),{cache:'no-store'});
+  if(!response.ok) throw new Error('Ainda não há ofertas publicadas pelo bot.');
+  const content=await response.text();
+  if(!content.trim()) throw new Error('Nenhuma oferta disponível no momento.');
+  const blocks=content.split(/\n\s*—{5,}\s*\n/g).map(x=>x.trim()).filter(Boolean);
+  root.replaceChildren();
+  blocks.forEach((message,index)=>{
+   const card=document.createElement('section');card.className='offer';
+   const body=document.createElement('div');body.textContent=message;
+   const button=document.createElement('button');button.textContent='Copiar mensagem';
+   button.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(message);button.textContent='Copiado!';setTimeout(()=>button.textContent='Copiar mensagem',1800)}
+    catch(e){button.textContent='Não foi possível copiar';}
+   });
+   card.append(body,document.createElement('br'),button);root.append(card);
+  });
+  status.textContent=blocks.length+' oferta(s) disponíveis.';
+ }catch(error){status.textContent=error.message;}
+}
+load();
+</script>
+</body></html>
