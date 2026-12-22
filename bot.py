@@ -80,10 +80,26 @@ def formatar_preco(valor):
         return str(valor)
 
 
-def criar_mensagem(produto):
-    nome = produto.get("productName") or "Oferta da Shopee"
-    preco = formatar_preco(produto.get("priceMin"))
-    link = produto.get("offerLink") or produto.get("productLink") or ""
+def numero(valor):
+    try:
+        return float(str(valor).replace(",", "."))
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def pontuar_oferta(oferta):
+    # Nota de 0 a 100: avaliação (40%), vendas (35%) e desconto (25%).
+    avaliacao = max(0.0, min(numero(oferta.get("avaliacao")) / 5.0, 1.0))
+    vendas = max(0.0, numero(oferta.get("vendas")))
+    vendas_normalizadas = min(__import__("math").log10(1 + vendas) / 4.0, 1.0)
+    desconto = max(0.0, min(numero(oferta.get("desconto")) / 100.0, 1.0))
+    return avaliacao * 40 + vendas_normalizadas * 35 + desconto * 25
+
+
+def criar_mensagem(oferta):
+    nome = oferta.get("nome") or "Oferta da Shopee"
+    preco = formatar_preco(oferta.get("preco"))
+    link = oferta.get("link") or ""
     if not link:
         return None
     linhas = [
@@ -92,8 +108,8 @@ def criar_mensagem(produto):
         f"🛍️ {nome}",
         f"💰 A partir de: {preco}",
     ]
-    if produto.get("shopName"):
-        linhas.append(f"🏪 Loja: {produto['shopName']}")
+    if oferta.get("loja"):
+        linhas.append(f"🏪 Loja: {oferta['loja']}")
     linhas.extend([
         "",
         f"🛒 GARANTA O SEU: {link}",
@@ -101,7 +117,6 @@ def criar_mensagem(produto):
         "⚠️ Preço e disponibilidade podem mudar. Confira no link.",
     ])
     return "\n".join(linhas)
-
 
 def main():
     if not APP_ID or not APP_SECRET:
@@ -151,9 +166,14 @@ def main():
             "vendas": produto.get("sales"),
         }
         ofertas.append(oferta)
-        mensagem = criar_mensagem(produto)
-        if mensagem:
-            mensagens.append(mensagem)
+
+    # Prioriza ofertas com boa avaliação, volume de vendas e desconto.
+    ofertas.sort(key=pontuar_oferta, reverse=True)
+    mensagens = [
+        mensagem
+        for oferta in ofertas
+        if (mensagem := criar_mensagem(oferta))
+    ]
 
     if not ofertas:
         raise RuntimeError("A Shopee não retornou ofertas com links válidos; arquivos anteriores preservados.")
