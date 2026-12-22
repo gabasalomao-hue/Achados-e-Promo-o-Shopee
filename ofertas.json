@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T21:45:27.107129+00:00",
+  "atualizado_em": "2026-12-22T22:25:29.042959+00:00",
   "paginas_consultadas": [
     1,
     2,
@@ -27,28 +27,28 @@
       "vendas": 2337
     },
     {
+      "id": "19899320839",
+      "nome": "Pijama Baby Doll Sensual Top Doll Curtinho Sensual Confortável Sem Bojo Completo Oferta Envio 24H",
+      "preco": "29.99",
+      "preco_maximo": "77.99",
+      "desconto": 57,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mwqf38qer475bf",
+      "link": "https://s.shopee.com.br/qm2kmD6wk",
+      "loja": "Carioca Fit",
+      "avaliacao": "4.8",
+      "vendas": 1238
+    },
+    {
       "id": "58268863717",
       "nome": "Blusinha Virginia Bata Tule Alcinha Camadas Com Bojo E Fivela Amarração Nas Costas Moda Feminina Verão",
-      "preco": "44.65",
+      "preco": "54.55",
       "preco_maximo": "64.35",
-      "desconto": 55,
+      "desconto": 45,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mth5gep6hclc04",
       "link": "https://s.shopee.com.br/4fylfmXUlp",
       "loja": "MilaEcom",
       "avaliacao": "4.8",
       "vendas": 2029
-    },
-    {
-      "id": "22094301885",
-      "nome": "Macaquinho Fitness Alcinha Costas Abertas Zero Transparencia",
-      "preco": "29.99",
-      "preco_maximo": "29.99",
-      "desconto": 87,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mmj2atq4ltdz52",
-      "link": "https://s.shopee.com.br/8AYdqDBqvf",
-      "loja": "kaizen Fitness",
-      "avaliacao": "4.8",
-      "vendas": 137
     },
     {
       "id": "22893963394",
