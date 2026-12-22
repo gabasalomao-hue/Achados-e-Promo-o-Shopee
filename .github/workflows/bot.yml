@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: atualizacao-ofertas-shopee
+  cancel-in-progress: true
+
 jobs:
   consultar-shopee:
     runs-on: ubuntu-latest
@@ -41,6 +45,7 @@ jobs:
             echo "As ofertas não mudaram; nenhum commit necessário."
           else
             git commit -m "Atualiza ofertas da Shopee"
+            git pull --rebase origin main
             git push
           fi
 
