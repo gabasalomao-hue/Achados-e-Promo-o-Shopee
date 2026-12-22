@@ -129,7 +129,8 @@ def main():
     # em vez de trocar apenas uma pagina por vez.
     produtos_por_id = {}
     paginas_consultadas = []
-    for pagina in range(1, 6):
+    # Amplia a amostra para reduzir a repetição causada por consultar poucas páginas.
+    for pagina in range(1, 11):
         print(f"Consultando a página {pagina} de ofertas da Shopee...")
         result = shopee_request(
             QUERY, {"listType": 0, "sortType": 2, "page": pagina, "limit": 10}
@@ -189,6 +190,9 @@ def main():
 
     # Prioriza ofertas com boa avaliação, volume de vendas e desconto.
     ofertas.sort(key=pontuar_oferta, reverse=True)
+    # Mantém 50 ofertas bem avaliadas, distribuídas pelo ranking completo,
+    # em vez de mostrar sempre apenas as primeiras posições.
+    ofertas = ofertas[::2][:50]
     mensagens = [
         mensagem
         for oferta in ofertas
