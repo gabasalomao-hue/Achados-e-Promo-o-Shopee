@@ -5,40 +5,69 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Achados e Promoções</title>
 <style>
-:root{color-scheme:light dark}body{font-family:system-ui,sans-serif;max-width:760px;margin:0 auto;padding:20px;line-height:1.45}
-h1{font-size:1.5rem}.muted{opacity:.7}.offer{border:1px solid #8886;border-radius:14px;padding:16px;margin:14px 0;white-space:pre-wrap;overflow-wrap:anywhere}
-button{border:0;border-radius:10px;padding:12px 16px;font-weight:700;cursor:pointer}
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,sans-serif;max-width:1000px;margin:0 auto;padding:20px;background:#f6f6f6;color:#222;line-height:1.45}
+header{text-align:center;margin:10px 0 24px}
+h1{font-size:1.7rem;margin-bottom:6px}
+.muted{color:#666;font-size:.92rem}
+#offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.offer{background:#fff;border:1px solid #e5e5e5;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 8px #0000000a}
+.offer img{width:100%;height:190px;object-fit:contain;background:#fff;border-radius:10px}
+.offer h2{font-size:1rem;line-height:1.35;margin:0;min-height:2.7em}
+.price{font-size:1.25rem;font-weight:800;color:#c62828}
+.store,.meta{font-size:.82rem;color:#666}
+.actions{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
+button,.buy{border:0;border-radius:10px;padding:11px 13px;font-weight:700;cursor:pointer;text-decoration:none;text-align:center;font-size:.9rem}
+.buy{background:#ee4d2d;color:#fff;flex:1}
+.copy{background:#eee;color:#222}
+#status{text-align:center;margin:12px 0 20px;color:#555}
+footer{text-align:center;margin:26px 0;color:#777;font-size:.8rem}
 </style>
 </head>
 <body>
+<header>
 <h1>🔥 Achados e Promoções</h1>
-<p class="muted">Ofertas da Shopee preparadas automaticamente. Confira preço e disponibilidade antes de publicar.</p>
+<p class="muted">Ofertas da Shopee atualizadas automaticamente. Confira preço e disponibilidade na loja.</p>
+</header>
 <p id="status">Carregando ofertas…</p>
 <div id="offers"></div>
+<footer>Os preços e a disponibilidade podem mudar a qualquer momento.</footer>
 <script>
-const source='https://raw.githubusercontent.com/gabasalomao-hue/Achados-e-Promo-o-Shopee/main/ofertas_prontas.txt';
+const source='https://raw.githubusercontent.com/gabasalomao-hue/Achados-e-Promo-o-Shopee/main/ofertas.json';
+const brl=new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'});
+function mensagem(p){
+ return '🔥 ACHADOS E PROMOÇÕES 🔥\n\n🛍️ '+p.nome+'\n💰 A partir de: '+(p.preco==null?'Consulte no link':brl.format(Number(p.preco)))+(p.loja?'\n🏪 Loja: '+p.loja:'')+'\n\n🛒 GARANTA O SEU: '+p.link+'\n\n⚠️ Preço e disponibilidade podem mudar. Confira no link.';
+}
 async function load(){
- const status=document.getElementById('status'), root=document.getElementById('offers');
+ const status=document.getElementById('status'),root=document.getElementById('offers');
  try{
   const response=await fetch(source+'?t='+Date.now(),{cache:'no-store'});
-  if(!response.ok) throw new Error('Ainda não há ofertas publicadas pelo bot.');
-  const content=await response.text();
-  if(!content.trim()) throw new Error('Nenhuma oferta disponível no momento.');
-  const blocks=content.split(/\n\s*—{5,}\s*\n/g).map(x=>x.trim()).filter(Boolean);
+  if(!response.ok)throw new Error('As ofertas ainda não foram publicadas pelo bot.');
+  const data=await response.json();
+  const products=Array.isArray(data.produtos)?data.produtos:[];
+  if(!products.length)throw new Error('Nenhuma oferta disponível no momento.');
   root.replaceChildren();
-  blocks.forEach((message,index)=>{
-   const card=document.createElement('section');card.className='offer';
-   const body=document.createElement('div');body.textContent=message;
-   const button=document.createElement('button');button.textContent='Copiar mensagem';
-   button.addEventListener('click',async()=>{
-    try{await navigator.clipboard.writeText(message);button.textContent='Copiado!';setTimeout(()=>button.textContent='Copiar mensagem',1800)}
-    catch(e){button.textContent='Não foi possível copiar';}
-   });
-   card.append(body,document.createElement('br'),button);root.append(card);
+  products.forEach(p=>{
+   const card=document.createElement('article');card.className='offer';
+   if(p.imagem){
+    const img=document.createElement('img');img.src=p.imagem;img.alt=p.nome||'Produto';img.loading='lazy';
+    img.onerror=()=>img.remove();card.append(img);
+   }
+   const name=document.createElement('h2');name.textContent=p.nome||'Oferta da Shopee';card.append(name);
+   const price=document.createElement('div');price.className='price';price.textContent=p.preco==null?'Consulte o preço':brl.format(Number(p.preco));card.append(price);
+   if(p.loja){const store=document.createElement('div');store.className='store';store.textContent='Loja: '+p.loja;card.append(store);}
+   if(p.desconto){const discount=document.createElement('div');discount.className='meta';discount.textContent='Desconto informado: '+p.desconto+'%';card.append(discount);}
+   const actions=document.createElement('div');actions.className='actions';
+   const buy=document.createElement('a');buy.className='buy';buy.href=p.link;buy.target='_blank';buy.rel='noopener noreferrer';buy.textContent='Ver oferta';actions.append(buy);
+   const copy=document.createElement('button');copy.className='copy';copy.textContent='Copiar';copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(mensagem(p));copy.textContent='Copiado!';setTimeout(()=>copy.textContent='Copiar',1600)}catch(e){copy.textContent='Erro ao copiar';}});actions.append(copy);
+   card.append(actions);root.append(card);
   });
-  status.textContent=blocks.length+' oferta(s) disponíveis.';
+  const when=data.atualizado_em?new Date(data.atualizado_em).toLocaleString('pt-BR'):'horário indisponível';
+  status.textContent=products.length+' ofertas disponíveis · Última atualização: '+when;
  }catch(error){status.textContent=error.message;}
 }
 load();
 </script>
-</body></html>
+</body>
+</html>
