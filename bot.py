@@ -132,7 +132,7 @@ def main():
 
     with open(ARQUIVO_OFERTAS, "w", encoding="utf-8") as arquivo:
         arquivo.write(
-            "\n\n" + ("—" * 32) + "\n\n".join(mensagens)
+            ("\n\n" + ("—" * 32) + "\n\n").join(mensagens)
             if mensagens
             else "Nenhuma oferta com link válido foi encontrada."
         )
