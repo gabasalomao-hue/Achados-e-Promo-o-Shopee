@@ -125,36 +125,47 @@ def main():
             "em Settings > Secrets and variables > Actions."
         )
 
-    # Busca varias paginas em cada execucao para renovar a vitrine,
-    # em vez de trocar apenas uma pagina por vez.
+    # Combina diferentes ordenações para ampliar a variedade do catálogo.
+    # listType 0 = recomendados; sortType 1, 2 e 5 = relevância, vendidos e comissão.
     produtos_por_id = {}
     paginas_consultadas = []
-    # Amplia a amostra para reduzir a repetição causada por consultar poucas páginas.
-    for pagina in range(1, 11):
-        print(f"Consultando a página {pagina} de ofertas da Shopee...")
-        result = shopee_request(
-            QUERY, {"listType": 0, "sortType": 2, "page": pagina, "limit": 10}
-        )
-        connection = result.get("data", {}).get("productOfferV2")
-        if connection is None:
-            raise RuntimeError(
-                f"A resposta da Shopee não trouxe productOfferV2 na página {pagina}."
+    for tipo_ordenacao in (1, 2, 5):
+        for pagina in range(1, 6):
+            print(
+                f"Consultando ofertas da Shopee: ordenação {tipo_ordenacao}, "
+                f"página {pagina}..."
             )
-        products_page = connection.get("nodes") or []
-        page_info = connection.get("pageInfo") or {}
-        paginas_consultadas.append(pagina)
-        for produto in products_page:
-            item_id = str(produto.get("itemId") or "")
-            if item_id:
-                produtos_por_id[item_id] = produto
-        print(
-            f"Página {pagina}: {len(products_page)} produto(s); "
-            f"hasNextPage={page_info.get('hasNextPage')}."
-        )
-        if not page_info.get("hasNextPage", True):
-            break
-        if not products_page:
-            break
+            result = shopee_request(
+                QUERY,
+                {
+                    "listType": 0,
+                    "sortType": tipo_ordenacao,
+                    "page": pagina,
+                    "limit": 10,
+                },
+            )
+            connection = result.get("data", {}).get("productOfferV2")
+            if connection is None:
+                raise RuntimeError(
+                    "A resposta da Shopee não trouxe productOfferV2 "
+                    f"(ordenação {tipo_ordenacao}, página {pagina})."
+                )
+            products_page = connection.get("nodes") or []
+            page_info = connection.get("pageInfo") or {}
+            paginas_consultadas.append(
+                {"sortType": tipo_ordenacao, "page": pagina}
+            )
+            for produto in products_page:
+                item_id = str(produto.get("itemId") or "")
+                if item_id:
+                    produtos_por_id[item_id] = produto
+            print(
+                f"Ordenação {tipo_ordenacao}, página {pagina}: "
+                f"{len(products_page)} produto(s); "
+                f"hasNextPage={page_info.get('hasNextPage')}."
+            )
+            if not page_info.get("hasNextPage", True) or not products_page:
+                break
 
     products = list(produtos_por_id.values())
     if not products:
