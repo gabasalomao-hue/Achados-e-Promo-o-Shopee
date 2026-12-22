@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 jobs:
-  validar-ofertas:
+  consultar-shopee:
     runs-on: ubuntu-latest
     steps:
       - name: Baixar repositorio
@@ -23,5 +23,11 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Validar e preparar ofertas
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Consultar ofertas da Shopee
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_APP_SECRET: ${{ secrets.SHOPEE_APP_SECRET }}
         run: python bot.py
