@@ -9,6 +9,7 @@ import requests
 API_URL = "https://open-api.affiliate.shopee.com.br/graphql"
 APP_ID = os.getenv("SHOPEE_APP_ID", "").strip()
 APP_SECRET = os.getenv("SHOPEE_APP_SECRET", "").strip()
+ARQUIVO_OFERTAS = "ofertas_prontas.txt"
 
 QUERY = """
 query ProductOfferV2($listType: Int, $sortType: Int, $page: Int, $limit: Int) {
@@ -67,6 +68,45 @@ def shopee_request(query, variables):
     return result
 
 
+def formatar_preco(valor):
+    if valor is None or valor == "":
+        return "Consulte o preço no link"
+    try:
+        numero = float(valor)
+        formatado = f"{numero:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+        return f"R$ {formatado}"
+    except (TypeError, ValueError):
+        return str(valor)
+
+
+def criar_mensagem(produto):
+    nome = produto.get("productName") or "Oferta da Shopee"
+    preco = formatar_preco(produto.get("priceMin"))
+    link = produto.get("offerLink") or produto.get("productLink") or ""
+
+    if not link:
+        return None
+
+    loja = produto.get("shopName")
+    linhas = [
+        "🔥 ACHADOS E PROMOÇÕES 🔥",
+        "",
+        f"🛍️ {nome}",
+        f"💰 A partir de: {preco}",
+    ]
+    if loja:
+        linhas.append(f"🏪 Loja: {loja}")
+    linhas.extend(
+        [
+            "",
+            f"🛒 GARANTA O SEU: {link}",
+            "",
+            "⚠️ Preço e disponibilidade podem mudar. Confira no link.",
+        ]
+    )
+    return "\n".join(linhas)
+
+
 def main():
     if not APP_ID or not APP_SECRET:
         raise RuntimeError(
@@ -84,17 +124,23 @@ def main():
         raise RuntimeError("A resposta não trouxe data.productOfferV2.")
 
     products = connection.get("nodes") or []
-    print(f"Conexão validada. A Shopee retornou {len(products)} oferta(s).")
-    for product in products:
-        name = product.get("productName") or "Produto sem nome"
-        price = product.get("priceMin")
-        link = product.get("offerLink") or product.get("productLink") or ""
-        print(f"- {name} | preço mínimo: {price} | link disponível: {'sim' if link else 'não'}")
+    mensagens = [
+        mensagem
+        for produto in products
+        if (mensagem := criar_mensagem(produto)) is not None
+    ]
 
-    print(
-        "Etapa concluída: ofertas consultadas. Nenhuma mensagem foi enviada "
-        "ao WhatsApp."
-    )
+    with open(ARQUIVO_OFERTAS, "w", encoding="utf-8") as arquivo:
+        arquivo.write(
+            "\n\n" + ("—" * 32) + "\n\n".join(mensagens)
+            if mensagens
+            else "Nenhuma oferta com link válido foi encontrada."
+        )
+
+    print(f"A Shopee retornou {len(products)} produto(s).")
+    print(f"{len(mensagens)} mensagem(ns) promocional(is) preparada(s).")
+    print(f"Arquivo gerado: {ARQUIVO_OFERTAS}")
+    print("Nenhuma mensagem foi enviada ao WhatsApp.")
 
 
 if __name__ == "__main__":
