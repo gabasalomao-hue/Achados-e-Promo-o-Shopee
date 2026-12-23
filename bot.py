@@ -201,9 +201,9 @@ def main():
 
     # Prioriza ofertas com boa avaliação, volume de vendas e desconto.
     ofertas.sort(key=pontuar_oferta, reverse=True)
-    # Alterna a vitrine a cada execução agendada, evitando repetir sempre
-    # os mesmos 50 produtos quando a Shopee mantém o ranking.
-    quantidade = min(50, len(ofertas))
+    # Publica apenas 20 ofertas por vez e alterna os grupos a cada execução,
+    # para que a vitrine realmente mostre produtos diferentes, não só outra ordem.
+    quantidade = min(20, len(ofertas))
     intervalo_segundos = 15 * 60  # o workflow consulta a Shopee a cada 15 minutos
     ciclo = int(time.time() // intervalo_segundos)
     inicio = (ciclo * quantidade) % len(ofertas)
