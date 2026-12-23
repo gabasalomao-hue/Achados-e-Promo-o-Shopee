@@ -5,6 +5,11 @@ on:
   push:
     branches:
       - main
+    # Evita que o próprio bot inicie outra execução ao salvar o catálogo/histórico.
+    paths-ignore:
+      - ofertas_prontas.txt
+      - ofertas.json
+      - produtos_ja_exibidos.json
   schedule:
     # Horarios UTC fora do inicio da hora para reduzir atrasos do GitHub.
     - cron: "7,22,37,52 * * * *"
