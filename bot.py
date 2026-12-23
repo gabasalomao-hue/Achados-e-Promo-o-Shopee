@@ -16,7 +16,7 @@ ARQUIVO_OFERTAS = "ofertas_prontas.txt"
 ARQUIVO_JSON = "ofertas.json"
 HISTORICO = "produtos_ja_exibidos.json"
 LIMITE_CATALOGO = 30
-LIMITE_POR_CATEGORIA = 4
+LIMITE_POR_CATEGORIA = 6
 
 QUERY = """
 query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: Int, $limit: Int) {
@@ -49,7 +49,13 @@ BUSCAS = {
     "Alimentos": ["doces", "snacks", "chocolate"],
     "Casa": ["utensilios de cozinha", "decoracao casa", "organizacao casa"],
     "Pets": ["produtos para pets", "brinquedo cachorro", "cama pet"],
-    "Moda": ["roupa masculina", "roupa feminina", "tenis"],
+    "Moda": [
+        "roupas masculinas", "camisetas masculinas", "calcas jeans masculinas",
+        "bermudas masculinas", "roupas femininas", "vestidos femininos",
+        "blusas femininas", "conjuntos femininos", "moda intima", "pijamas",
+        "roupas infantis", "tenis casual", "sandalias", "jaquetas e casacos",
+        "shorts femininos", "camisas masculinas", "roupas de academia",
+    ],
     "Fitness": ["fitness", "academia", "garrafa esportiva"],
     "Games": ["games", "controle videogame", "acessorios gamer"],
     "Papelaria": ["papelaria", "material escolar", "canetas"],
@@ -179,16 +185,29 @@ def main():
         })
 
     candidatos.sort(key=pontuar, reverse=True)
-    escolhidos = []
-    contagem = {}
+    # Distribui primeiro uma oferta de cada categoria e depois completa
+    # em rodadas, evitando que uma categoria domine o catálogo.
+    por_categoria = {}
     for oferta in candidatos:
-        cat = oferta["categoria"]
-        if contagem.get(cat, 0) >= LIMITE_POR_CATEGORIA:
-            continue
-        escolhidos.append(oferta)
-        contagem[cat] = contagem.get(cat, 0) + 1
-        if len(escolhidos) >= LIMITE_CATALOGO:
+        por_categoria.setdefault(oferta["categoria"], []).append(oferta)
+
+    escolhidos = []
+    contagem = {cat: 0 for cat in por_categoria}
+    categorias_ordenadas = sorted(por_categoria)
+    rodada = 0
+    while len(escolhidos) < LIMITE_CATALOGO:
+        adicionou = False
+        for cat in categorias_ordenadas:
+            itens = por_categoria[cat]
+            if rodada < len(itens) and contagem[cat] < LIMITE_POR_CATEGORIA:
+                escolhidos.append(itens[rodada])
+                contagem[cat] += 1
+                adicionou = True
+                if len(escolhidos) >= LIMITE_CATALOGO:
+                    break
+        if not adicionou:
             break
+        rodada += 1
 
     if not escolhidos:
         raise RuntimeError("Não há produtos inéditos nesta rodada. O catálogo anterior foi preservado para evitar repetidos.")
