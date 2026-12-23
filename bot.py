@@ -19,7 +19,7 @@ LIMITE_CATALOGO = 30
 LIMITE_POR_CATEGORIA = 6
 
 QUERY = """
-query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: Int, $limit: Int) {
+query ProductOfferV2($keyword: String, $sortType: Int, $page: Int, $limit: Int) {
   productOfferV2(keyword: $keyword, listType: $listType, sortType: $sortType, page: $page, limit: $limit) {
     nodes {
       itemId
@@ -59,14 +59,13 @@ BUSCAS = {
     "Fitness": ["fitness", "academia", "garrafa esportiva"],
     "Games": ["games", "controle videogame", "acessorios gamer"],
     "Papelaria": ["papelaria", "material escolar", "canetas"],
-    "Bebês": ["produtos para bebe", " brinquedo bebe"],
+    "Bebês": ["produtos para bebe", "brinquedo bebe"],
     "Automotivo": ["acessorios automotivos", "organizadores carro"],
 }
 
 def shopee_request(keyword, page=1):
     variables = {
         "keyword": keyword,
-        "listType": 0,
         "sortType": 2,
         "page": page,
         "limit": 20,
@@ -80,17 +79,29 @@ def shopee_request(keyword, page=1):
         "Content-Type": "application/json",
         "Authorization": f"SHA256 Credential={APP_ID}, Timestamp={timestamp}, Signature={signature}",
     }
-    response = requests.post(API_URL, data=body.encode("utf-8"),
-                             headers=headers, timeout=40)
-    response.raise_for_status()
-    result = response.json()
-    if result.get("errors"):
-        messages = "; ".join(e.get("message", "Erro GraphQL") for e in result["errors"])
-        raise RuntimeError(f"Erro da API Shopee na busca '{keyword}': {messages}")
-    connection = result.get("data", {}).get("productOfferV2")
-    if connection is None:
-        raise RuntimeError(f"A Shopee não retornou resultados para '{keyword}'.")
-    return connection.get("nodes") or []
+    ultimo_erro = None
+    # A Shopee pode responder com erro interno transitório. Repetimos com
+    # espera crescente, sem acelerar chamadas em sequência.
+    for tentativa, espera in enumerate((0, 2, 5), start=1):
+        if espera:
+            time.sleep(espera)
+        try:
+            response = requests.post(API_URL, data=body.encode("utf-8"),
+                                     headers=headers, timeout=40)
+            response.raise_for_status()
+            result = response.json()
+            if result.get("errors"):
+                messages = "; ".join(e.get("message", "Erro GraphQL") for e in result["errors"])
+                raise RuntimeError(messages)
+            connection = result.get("data", {}).get("productOfferV2")
+            if connection is None:
+                raise RuntimeError("A Shopee não retornou productOfferV2.")
+            return connection.get("nodes") or []
+        except Exception as exc:
+            ultimo_erro = exc
+            if tentativa < 3:
+                print(f"Tentativa {tentativa}/3 falhou para '{keyword}': {exc}. Tentando novamente.")
+    raise RuntimeError(f"Erro da API Shopee na busca '{keyword}' após 3 tentativas: {ultimo_erro}")
 
 def numero(valor):
     try:
@@ -156,7 +167,8 @@ def main():
                     atual = por_id.get(item_id)
                     if atual is None:
                         por_id[item_id] = (p, categoria)
-                time.sleep(0.35)
+                # Espaça as consultas para reduzir falhas transitórias da API.
+                time.sleep(1.2)
             except Exception as exc:
                 erros_busca.append(f"{categoria}/{termo}: {exc}")
                 print(f"Aviso: {exc}", file=sys.stderr)
