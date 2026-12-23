@@ -1,6 +1,7 @@
 import hashlib
 import json
 import os
+import random
 import sys
 import time
 from datetime import datetime, timezone
@@ -125,24 +126,20 @@ def main():
             "em Settings > Secrets and variables > Actions."
         )
 
-    # Busca separadamente quatro categorias para evitar uma vitrine dominada por um único tipo de produto.
-    categorias = {
-        "Utensílios de cozinha": "utensilios cozinha",
-        "Eletrônicos": "fone bluetooth",
-        "Roupas femininas": "roupa feminina",
-        "Roupas masculinas": "roupa masculina",
-    }
+    # Busca ofertas gerais em várias ordenações e páginas para encontrar produtos inéditos.
     produtos_por_id = {}
     paginas_consultadas = []
-    for categoria, palavra_chave in categorias.items():
-        print(f"Buscando categoria: {categoria} ({palavra_chave})...")
-        for pagina in range(1, 4):
+    for tipo_ordenacao in (1, 2, 5):
+        for pagina in range(1, 11):
+            print(
+                f"Consultando Shopee: ordenação {tipo_ordenacao}, página {pagina}..."
+            )
             result = shopee_request(
                 QUERY,
                 {
-                    "keyword": palavra_chave,
+                    "keyword": None,
                     "listType": 0,
-                    "sortType": 2,
+                    "sortType": tipo_ordenacao,
                     "page": pagina,
                     "limit": 20,
                 },
@@ -150,20 +147,21 @@ def main():
             connection = result.get("data", {}).get("productOfferV2")
             if connection is None:
                 raise RuntimeError(
-                    f"A Shopee não retornou productOfferV2 para {categoria}."
+                    "A Shopee não retornou productOfferV2 "
+                    f"(ordenação {tipo_ordenacao}, página {pagina})."
                 )
             products_page = connection.get("nodes") or []
             page_info = connection.get("pageInfo") or {}
             paginas_consultadas.append(
-                {"categoria": categoria, "page": pagina}
+                {"sortType": tipo_ordenacao, "page": pagina}
             )
             for produto in products_page:
                 item_id = str(produto.get("itemId") or "")
                 if item_id:
-                    produto["_categoria"] = categoria
                     produtos_por_id[item_id] = produto
             print(
-                f"{categoria}, página {pagina}: {len(products_page)} produto(s)."
+                f"Ordenação {tipo_ordenacao}, página {pagina}: "
+                f"{len(products_page)} produto(s)."
             )
             if not page_info.get("hasNextPage", True) or not products_page:
                 break
@@ -201,20 +199,32 @@ def main():
         }
         ofertas.append(oferta)
 
-    # Mantém até 4 ofertas por categoria para distribuir a vitrine.
-    ofertas_por_categoria = []
-    categorias_em_ordem = list(categorias.keys())
-    for categoria in categorias_em_ordem:
-        grupo = [o for o in ofertas if o.get("categoria") == categoria]
-        grupo.sort(key=pontuar_oferta, reverse=True)
-        ofertas_por_categoria.extend(grupo[:4])
-    ofertas = ofertas_por_categoria or ofertas
-    # Alterna blocos de 10 entre o conjunto diversificado de até 16 ofertas.
-    quantidade = min(10, len(ofertas))
-    intervalo_segundos = 15 * 60  # o workflow consulta a Shopee a cada 15 minutos
-    ciclo = int(time.time() // intervalo_segundos)
-    inicio = (ciclo * quantidade) % len(ofertas)
-    ofertas = (ofertas + ofertas)[inicio:inicio + quantidade]
+    # Histórico permanente de IDs já exibidos: nunca repetir um produto no catálogo.
+    arquivo_historico = "produtos_ja_exibidos.json"
+    try:
+        with open(arquivo_historico, "r", encoding="utf-8") as arquivo:
+            ids_ja_exibidos = set(json.load(arquivo))
+    except FileNotFoundError:
+        ids_ja_exibidos = set()
+
+    ofertas_novas = [
+        oferta for oferta in ofertas
+        if oferta.get("id") and oferta["id"] not in ids_ja_exibidos
+    ]
+    ofertas_novas.sort(key=pontuar_oferta, reverse=True)
+    random.shuffle(ofertas_novas)
+    # Publica até 10 produtos inéditos. Se não houver novidades suficientes,
+    # publica menos em vez de repetir itens antigos.
+    ofertas = ofertas_novas[:10]
+    if not ofertas:
+        raise RuntimeError(
+            "A busca não encontrou produtos inéditos. O catálogo anterior foi preservado "
+            "para não repetir ofertas já exibidas."
+        )
+    ids_ja_exibidos.update(oferta["id"] for oferta in ofertas)
+    with open(arquivo_historico, "w", encoding="utf-8") as arquivo:
+        json.dump(sorted(ids_ja_exibidos), arquivo, ensure_ascii=False, indent=2)
+
     mensagens = [
         mensagem
         for oferta in ofertas
