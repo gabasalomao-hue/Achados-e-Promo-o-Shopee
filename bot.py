@@ -4,6 +4,7 @@ import os
 import random
 import sys
 import time
+import math
 from datetime import datetime, timezone
 
 import requests
@@ -13,6 +14,9 @@ APP_ID = os.getenv("SHOPEE_APP_ID", "").strip()
 APP_SECRET = os.getenv("SHOPEE_APP_SECRET", "").strip()
 ARQUIVO_OFERTAS = "ofertas_prontas.txt"
 ARQUIVO_JSON = "ofertas.json"
+HISTORICO = "produtos_ja_exibidos.json"
+LIMITE_CATALOGO = 30
+LIMITE_POR_CATEGORIA = 4
 
 QUERY = """
 query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: Int, $limit: Int) {
@@ -30,55 +34,57 @@ query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: In
       ratingStar
       shopName
     }
-    pageInfo {
-      page
-      limit
-      hasNextPage
-    }
+    pageInfo { page limit hasNextPage }
   }
 }
 """
 
+# Consultas por assunto para que o catálogo não fique limitado a roupas.
+BUSCAS = {
+    "Skincare": ["skincare", "protetor solar facial", "serum facial"],
+    "Maquiagem": ["maquiagem", "batom", "paleta de sombras"],
+    "Eletrônicos": ["eletronicos", "fone bluetooth", "carregador"],
+    "Brinquedos": ["brinquedos", "lego brinquedo", "boneca"],
+    "Acessórios": ["acessorios", "bolsa feminina", "relogio"],
+    "Alimentos": ["doces", "snacks", "chocolate"],
+    "Casa": ["utensilios de cozinha", "decoracao casa", "organizacao casa"],
+    "Pets": ["produtos para pets", "brinquedo cachorro", "cama pet"],
+    "Moda": ["roupa masculina", "roupa feminina", "tenis"],
+    "Fitness": ["fitness", "academia", "garrafa esportiva"],
+    "Games": ["games", "controle videogame", "acessorios gamer"],
+    "Papelaria": ["papelaria", "material escolar", "canetas"],
+    "Bebês": ["produtos para bebe", " brinquedo bebe"],
+    "Automotivo": ["acessorios automotivos", "organizadores carro"],
+}
 
-def shopee_request(query, variables):
-    body = json.dumps(
-        {"query": query, "variables": variables},
-        ensure_ascii=False,
-        separators=(",", ":"),
-    )
+def shopee_request(keyword, page=1):
+    variables = {
+        "keyword": keyword,
+        "listType": 0,
+        "sortType": 2,
+        "page": page,
+        "limit": 20,
+    }
+    body = json.dumps({"query": QUERY, "variables": variables},
+                      ensure_ascii=False, separators=(",", ":"))
     timestamp = str(int(time.time()))
     signature_base = f"{APP_ID}{timestamp}{body}{APP_SECRET}"
     signature = hashlib.sha256(signature_base.encode("utf-8")).hexdigest()
     headers = {
         "Content-Type": "application/json",
-        "Authorization": (
-            f"SHA256 Credential={APP_ID}, Timestamp={timestamp}, "
-            f"Signature={signature}"
-        ),
+        "Authorization": f"SHA256 Credential={APP_ID}, Timestamp={timestamp}, Signature={signature}",
     }
-    response = requests.post(
-        API_URL, data=body.encode("utf-8"), headers=headers, timeout=30
-    )
+    response = requests.post(API_URL, data=body.encode("utf-8"),
+                             headers=headers, timeout=40)
     response.raise_for_status()
     result = response.json()
     if result.get("errors"):
-        messages = "; ".join(
-            error.get("message", "Erro GraphQL") for error in result["errors"]
-        )
-        raise RuntimeError(f"A Shopee retornou erro GraphQL: {messages}")
-    return result
-
-
-def formatar_preco(valor):
-    if valor is None or valor == "":
-        return "Consulte o preço no link"
-    try:
-        numero = float(valor)
-        formatado = f"{numero:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
-        return f"R$ {formatado}"
-    except (TypeError, ValueError):
-        return str(valor)
-
+        messages = "; ".join(e.get("message", "Erro GraphQL") for e in result["errors"])
+        raise RuntimeError(f"Erro da API Shopee na busca '{keyword}': {messages}")
+    connection = result.get("data", {}).get("productOfferV2")
+    if connection is None:
+        raise RuntimeError(f"A Shopee não retornou resultados para '{keyword}'.")
+    return connection.get("nodes") or []
 
 def numero(valor):
     try:
@@ -86,170 +92,128 @@ def numero(valor):
     except (TypeError, ValueError):
         return 0.0
 
+def formatar_preco(valor):
+    if valor is None or valor == "":
+        return "Consulte o preço no link"
+    try:
+        return "R$ " + f"{float(valor):,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    except (TypeError, ValueError):
+        return str(valor)
 
-def pontuar_oferta(oferta):
-    # Nota de 0 a 100: avaliação (40%), vendas (35%) e desconto (25%).
-    avaliacao = max(0.0, min(numero(oferta.get("avaliacao")) / 5.0, 1.0))
-    vendas = max(0.0, numero(oferta.get("vendas")))
-    vendas_normalizadas = min(__import__("math").log10(1 + vendas) / 4.0, 1.0)
-    desconto = max(0.0, min(numero(oferta.get("desconto")) / 100.0, 1.0))
-    return avaliacao * 40 + vendas_normalizadas * 35 + desconto * 25
-
+def pontuar(oferta):
+    avaliacao = max(0.0, min(numero(oferta.get("avaliacao")) / 5, 1))
+    vendas = min(math.log10(1 + max(0, numero(oferta.get("vendas")))) / 4, 1)
+    desconto = max(0.0, min(numero(oferta.get("desconto")) / 100, 1))
+    return avaliacao * 40 + vendas * 35 + desconto * 25
 
 def criar_mensagem(oferta):
-    nome = oferta.get("nome") or "Oferta da Shopee"
-    preco = formatar_preco(oferta.get("preco"))
-    link = oferta.get("link") or ""
+    link = oferta.get("link")
     if not link:
         return None
     linhas = [
-        "🔥 ACHADOS E PROMOÇÕES 🔥",
-        "",
-        f"🛍️ {nome}",
-        f"💰 A partir de: {preco}",
+        "🔥 ACHADOS E PROMOÇÕES 🔥", "",
+        f"🛍️ {oferta.get('nome') or 'Oferta da Shopee'}",
+        f"💰 A partir de: {formatar_preco(oferta.get('preco'))}",
+        f"🏷️ Categoria: {oferta.get('categoria', 'Outros')}",
     ]
     if oferta.get("loja"):
         linhas.append(f"🏪 Loja: {oferta['loja']}")
-    linhas.extend([
-        "",
-        f"🛒 GARANTA O SEU: {link}",
-        "",
-        "⚠️ Preço e disponibilidade podem mudar. Confira no link.",
-    ])
+    linhas += ["", f"🛒 GARANTA O SEU: {link}", "",
+               "⚠️ Preço e disponibilidade podem mudar. Confira no link."]
     return "\n".join(linhas)
+
+def carregar_historico():
+    try:
+        with open(HISTORICO, "r", encoding="utf-8") as f:
+            return set(str(x) for x in json.load(f))
+    except FileNotFoundError:
+        return set()
 
 def main():
     if not APP_ID or not APP_SECRET:
-        raise RuntimeError(
-            "Credenciais ausentes. Configure SHOPEE_APP_ID e SHOPEE_APP_SECRET "
-            "em Settings > Secrets and variables > Actions."
-        )
+        raise RuntimeError("Configure SHOPEE_APP_ID e SHOPEE_APP_SECRET em Settings > Secrets and variables > Actions.")
 
-    # Busca ofertas gerais em várias ordenações e páginas para encontrar produtos inéditos.
-    produtos_por_id = {}
-    paginas_consultadas = []
-    for tipo_ordenacao in (1, 2, 5):
-        for pagina in range(1, 11):
-            print(
-                f"Consultando Shopee: ordenação {tipo_ordenacao}, página {pagina}..."
-            )
-            result = shopee_request(
-                QUERY,
-                {
-                    "keyword": None,
-                    "listType": 0,
-                    "sortType": tipo_ordenacao,
-                    "page": pagina,
-                    "limit": 20,
-                },
-            )
-            connection = result.get("data", {}).get("productOfferV2")
-            if connection is None:
-                raise RuntimeError(
-                    "A Shopee não retornou productOfferV2 "
-                    f"(ordenação {tipo_ordenacao}, página {pagina})."
-                )
-            products_page = connection.get("nodes") or []
-            page_info = connection.get("pageInfo") or {}
-            paginas_consultadas.append(
-                {"sortType": tipo_ordenacao, "page": pagina}
-            )
-            for produto in products_page:
-                item_id = str(produto.get("itemId") or "")
-                if item_id:
-                    produtos_por_id[item_id] = produto
-            print(
-                f"Ordenação {tipo_ordenacao}, página {pagina}: "
-                f"{len(products_page)} produto(s)."
-            )
-            if not page_info.get("hasNextPage", True) or not products_page:
-                break
+    por_id = {}
+    buscas_ok = []
+    erros_busca = []
+    for categoria, termos in BUSCAS.items():
+        for termo in termos:
+            print(f"Buscando {categoria}: {termo}")
+            try:
+                produtos = shopee_request(termo)
+                buscas_ok.append({"categoria": categoria, "termo": termo, "quantidade": len(produtos)})
+                for p in produtos:
+                    item_id = str(p.get("itemId") or "")
+                    link = p.get("offerLink")
+                    if not item_id or not link:
+                        continue
+                    atual = por_id.get(item_id)
+                    if atual is None:
+                        por_id[item_id] = (p, categoria)
+                time.sleep(0.35)
+            except Exception as exc:
+                erros_busca.append(f"{categoria}/{termo}: {exc}")
+                print(f"Aviso: {exc}", file=sys.stderr)
 
-    products = list(produtos_por_id.values())
-    if not products:
-        raise RuntimeError(
-            "A Shopee não retornou produtos; os arquivos anteriores foram preservados."
-        )
-    print(
-        f"Busca concluída: {len(products)} produtos únicos em "
-        f"{len(paginas_consultadas)} página(s)."
-    )
+    if not por_id:
+        raise RuntimeError("Nenhuma oferta foi encontrada. Catálogo anterior preservado. " +
+                           " | ".join(erros_busca[:3]))
 
-    ofertas = []
-    mensagens = []
-    ids_vistos = set()
-    for produto in products:
-        link = produto.get("offerLink")
-        if not link or produto.get("itemId") in ids_vistos:
+    ja_exibidos = carregar_historico()
+    candidatos = []
+    for item_id, (p, categoria) in por_id.items():
+        if item_id in ja_exibidos:
             continue
-        ids_vistos.add(produto.get("itemId"))
-        oferta = {
-            "id": str(produto.get("itemId", "")),
-            "nome": produto.get("productName") or "Oferta da Shopee",
-            "preco": produto.get("priceMin"),
-            "preco_maximo": produto.get("priceMax"),
-            "desconto": produto.get("priceDiscountRate"),
-            "imagem": produto.get("imageUrl"),
-            "link": link,
-            "loja": produto.get("shopName"),
-            "avaliacao": produto.get("ratingStar"),
-            "vendas": produto.get("sales"),
-            "categoria": produto.get("_categoria", "Outros"),
-        }
-        ofertas.append(oferta)
+        candidatos.append({
+            "id": item_id,
+            "nome": p.get("productName") or "Oferta da Shopee",
+            "preco": p.get("priceMin"),
+            "preco_maximo": p.get("priceMax"),
+            "desconto": p.get("priceDiscountRate"),
+            "imagem": p.get("imageUrl"),
+            "link": p.get("offerLink"),
+            "loja": p.get("shopName"),
+            "avaliacao": p.get("ratingStar"),
+            "vendas": p.get("sales"),
+            "categoria": categoria,
+        })
 
-    # Histórico permanente de IDs já exibidos: nunca repetir um produto no catálogo.
-    arquivo_historico = "produtos_ja_exibidos.json"
-    try:
-        with open(arquivo_historico, "r", encoding="utf-8") as arquivo:
-            ids_ja_exibidos = set(json.load(arquivo))
-    except FileNotFoundError:
-        ids_ja_exibidos = set()
+    candidatos.sort(key=pontuar, reverse=True)
+    escolhidos = []
+    contagem = {}
+    for oferta in candidatos:
+        cat = oferta["categoria"]
+        if contagem.get(cat, 0) >= LIMITE_POR_CATEGORIA:
+            continue
+        escolhidos.append(oferta)
+        contagem[cat] = contagem.get(cat, 0) + 1
+        if len(escolhidos) >= LIMITE_CATALOGO:
+            break
 
-    ofertas_novas = [
-        oferta for oferta in ofertas
-        if oferta.get("id") and oferta["id"] not in ids_ja_exibidos
-    ]
-    ofertas_novas.sort(key=pontuar_oferta, reverse=True)
-    random.shuffle(ofertas_novas)
-    # Publica até 10 produtos inéditos. Se não houver novidades suficientes,
-    # publica menos em vez de repetir itens antigos.
-    ofertas = ofertas_novas[:10]
-    if not ofertas:
-        raise RuntimeError(
-            "A busca não encontrou produtos inéditos. O catálogo anterior foi preservado "
-            "para não repetir ofertas já exibidas."
-        )
-    ids_ja_exibidos.update(oferta["id"] for oferta in ofertas)
-    with open(arquivo_historico, "w", encoding="utf-8") as arquivo:
-        json.dump(sorted(ids_ja_exibidos), arquivo, ensure_ascii=False, indent=2)
+    if not escolhidos:
+        raise RuntimeError("Não há produtos inéditos nesta rodada. O catálogo anterior foi preservado para evitar repetidos.")
 
-    mensagens = [
-        mensagem
-        for oferta in ofertas
-        if (mensagem := criar_mensagem(oferta))
-    ]
-
-    if not ofertas:
-        raise RuntimeError("A Shopee não retornou ofertas com links válidos; arquivos anteriores preservados.")
-
-    with open(ARQUIVO_OFERTAS, "w", encoding="utf-8") as arquivo:
-        arquivo.write(("\n\n" + ("—" * 32) + "\n\n").join(mensagens))
-
-    dados_site = {
+    # Só registra no histórico depois de preparar os arquivos com sucesso.
+    mensagens = [m for o in escolhidos if (m := criar_mensagem(o))]
+    dados = {
         "atualizado_em": datetime.now(timezone.utc).isoformat(),
-        "paginas_consultadas": paginas_consultadas,
-        "total": len(ofertas),
-        "produtos": ofertas,
+        "total": len(escolhidos),
+        "categorias": sorted({o["categoria"] for o in escolhidos}),
+        "buscas_consultadas": buscas_ok,
+        "avisos_busca": erros_busca[:10],
+        "produtos": escolhidos,
     }
-    with open(ARQUIVO_JSON, "w", encoding="utf-8") as arquivo:
-        json.dump(dados_site, arquivo, ensure_ascii=False, indent=2)
+    with open(ARQUIVO_OFERTAS, "w", encoding="utf-8") as f:
+        f.write(("\n\n" + ("—" * 32) + "\n\n").join(mensagens))
+    with open(ARQUIVO_JSON, "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, indent=2)
+    ja_exibidos.update(o["id"] for o in escolhidos)
+    with open(HISTORICO, "w", encoding="utf-8") as f:
+        json.dump(sorted(ja_exibidos), f, ensure_ascii=False, indent=2)
 
-    print(f"A Shopee retornou {len(ofertas)} produto(s) na página {pagina}.")
-    print(f"{len(mensagens)} mensagem(ns) promocional(is) preparada(s).")
-    print(f"Arquivos gerados: {ARQUIVO_OFERTAS} e {ARQUIVO_JSON}")
+    print(f"Catálogo preparado: {len(escolhidos)} produtos em {len(dados['categorias'])} categorias.")
+    print("Categorias: " + ", ".join(dados["categorias"]))
     print("Nenhuma mensagem foi enviada ao WhatsApp.")
-
 
 if __name__ == "__main__":
     try:
