@@ -14,8 +14,8 @@ ARQUIVO_OFERTAS = "ofertas_prontas.txt"
 ARQUIVO_JSON = "ofertas.json"
 
 QUERY = """
-query ProductOfferV2($listType: Int, $sortType: Int, $page: Int, $limit: Int) {
-  productOfferV2(listType: $listType, sortType: $sortType, page: $page, limit: $limit) {
+query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: Int, $limit: Int) {
+  productOfferV2(keyword: $keyword, listType: $listType, sortType: $sortType, page: $page, limit: $limit) {
     nodes {
       itemId
       productName
@@ -125,44 +125,45 @@ def main():
             "em Settings > Secrets and variables > Actions."
         )
 
-    # Combina diferentes ordenações para ampliar a variedade do catálogo.
-    # listType 0 = recomendados; sortType 1, 2 e 5 = relevância, vendidos e comissão.
+    # Busca separadamente quatro categorias para evitar uma vitrine dominada por um único tipo de produto.
+    categorias = {
+        "Utensílios de cozinha": "utensilios cozinha",
+        "Eletrônicos": "fone bluetooth",
+        "Roupas femininas": "roupa feminina",
+        "Roupas masculinas": "roupa masculina",
+    }
     produtos_por_id = {}
     paginas_consultadas = []
-    for tipo_ordenacao in (1, 2, 5):
-        for pagina in range(1, 6):
-            print(
-                f"Consultando ofertas da Shopee: ordenação {tipo_ordenacao}, "
-                f"página {pagina}..."
-            )
+    for categoria, palavra_chave in categorias.items():
+        print(f"Buscando categoria: {categoria} ({palavra_chave})...")
+        for pagina in range(1, 4):
             result = shopee_request(
                 QUERY,
                 {
+                    "keyword": palavra_chave,
                     "listType": 0,
-                    "sortType": tipo_ordenacao,
+                    "sortType": 2,
                     "page": pagina,
-                    "limit": 10,
+                    "limit": 20,
                 },
             )
             connection = result.get("data", {}).get("productOfferV2")
             if connection is None:
                 raise RuntimeError(
-                    "A resposta da Shopee não trouxe productOfferV2 "
-                    f"(ordenação {tipo_ordenacao}, página {pagina})."
+                    f"A Shopee não retornou productOfferV2 para {categoria}."
                 )
             products_page = connection.get("nodes") or []
             page_info = connection.get("pageInfo") or {}
             paginas_consultadas.append(
-                {"sortType": tipo_ordenacao, "page": pagina}
+                {"categoria": categoria, "page": pagina}
             )
             for produto in products_page:
                 item_id = str(produto.get("itemId") or "")
                 if item_id:
+                    produto["_categoria"] = categoria
                     produtos_por_id[item_id] = produto
             print(
-                f"Ordenação {tipo_ordenacao}, página {pagina}: "
-                f"{len(products_page)} produto(s); "
-                f"hasNextPage={page_info.get('hasNextPage')}."
+                f"{categoria}, página {pagina}: {len(products_page)} produto(s)."
             )
             if not page_info.get("hasNextPage", True) or not products_page:
                 break
@@ -196,13 +197,19 @@ def main():
             "loja": produto.get("shopName"),
             "avaliacao": produto.get("ratingStar"),
             "vendas": produto.get("sales"),
+            "categoria": produto.get("_categoria", "Outros"),
         }
         ofertas.append(oferta)
 
-    # Prioriza ofertas com boa avaliação, volume de vendas e desconto.
-    ofertas.sort(key=pontuar_oferta, reverse=True)
-    # Publica até 10 ofertas por vez; blocos menores permitem alternância mesmo quando
-    # a busca retorna apenas 20 produtos únicos, evitando repetir sempre a vitrine inteira.
+    # Mantém até 4 ofertas por categoria para distribuir a vitrine.
+    ofertas_por_categoria = []
+    categorias_em_ordem = list(categorias.keys())
+    for categoria in categorias_em_ordem:
+        grupo = [o for o in ofertas if o.get("categoria") == categoria]
+        grupo.sort(key=pontuar_oferta, reverse=True)
+        ofertas_por_categoria.extend(grupo[:4])
+    ofertas = ofertas_por_categoria or ofertas
+    # Alterna blocos de 10 entre o conjunto diversificado de até 16 ofertas.
     quantidade = min(10, len(ofertas))
     intervalo_segundos = 15 * 60  # o workflow consulta a Shopee a cada 15 minutos
     ciclo = int(time.time() // intervalo_segundos)
