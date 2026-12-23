@@ -25,7 +25,6 @@ query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: In
       priceDiscountRate
       imageUrl
       offerLink
-      productLink
       commissionRate
       sales
       ratingStar
@@ -180,7 +179,7 @@ def main():
     mensagens = []
     ids_vistos = set()
     for produto in products:
-        link = produto.get("offerLink") or produto.get("productLink")
+        link = produto.get("offerLink")
         if not link or produto.get("itemId") in ids_vistos:
             continue
         ids_vistos.add(produto.get("itemId"))
