@@ -19,7 +19,7 @@ LIMITE_CATALOGO = 30
 LIMITE_POR_CATEGORIA = 6
 
 QUERY = """
-query ProductOfferV2($keyword: String, $sortType: Int, $page: Int, $limit: Int) {
+query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: Int, $limit: Int) {
   productOfferV2(keyword: $keyword, listType: $listType, sortType: $sortType, page: $page, limit: $limit) {
     nodes {
       itemId
@@ -66,6 +66,7 @@ BUSCAS = {
 def shopee_request(keyword, page=1):
     variables = {
         "keyword": keyword,
+        "listType": 0,
         "sortType": 2,
         "page": page,
         "limit": 20,
@@ -167,7 +168,6 @@ def main():
                     atual = por_id.get(item_id)
                     if atual is None:
                         por_id[item_id] = (p, categoria)
-                # Espaça as consultas para reduzir falhas transitórias da API.
                 time.sleep(1.2)
             except Exception as exc:
                 erros_busca.append(f"{categoria}/{termo}: {exc}")
@@ -197,8 +197,6 @@ def main():
         })
 
     candidatos.sort(key=pontuar, reverse=True)
-    # Distribui primeiro uma oferta de cada categoria e depois completa
-    # em rodadas, evitando que uma categoria domine o catálogo.
     por_categoria = {}
     for oferta in candidatos:
         por_categoria.setdefault(oferta["categoria"], []).append(oferta)
@@ -224,7 +222,6 @@ def main():
     if not escolhidos:
         raise RuntimeError("Não há produtos inéditos nesta rodada. O catálogo anterior foi preservado para evitar repetidos.")
 
-    # Só registra no histórico depois de preparar os arquivos com sucesso.
     mensagens = [m for o in escolhidos if (m := criar_mensagem(o))]
     dados = {
         "atualizado_em": datetime.now(timezone.utc).isoformat(),
