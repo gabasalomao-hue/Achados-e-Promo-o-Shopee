@@ -1,11 +1,10 @@
 {
-  "atualizado_em": "2026-12-23T23:45:26.555580+00:00",
-  "total": 25,
+  "atualizado_em": "2026-12-24T00:29:53.740082+00:00",
+  "total": 24,
   "categorias": [
-    "Automotivo",
-    "Brinquedos",
-    "Maquiagem",
-    "Moda",
+    "Games",
+    "Moda feminina",
+    "Moda masculina",
     "Pets",
     "Skincare"
   ],
@@ -18,6 +17,11 @@
     {
       "categoria": "Skincare",
       "termo": "protetor solar facial",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Skincare",
+      "termo": "serum facial",
       "quantidade": 20
     },
     {
@@ -56,13 +60,18 @@
       "quantidade": 20
     },
     {
-      "categoria": "Brinquedos",
-      "termo": "boneca",
+      "categoria": "Acessórios",
+      "termo": "acessorios",
       "quantidade": 20
     },
     {
       "categoria": "Acessórios",
       "termo": "bolsa feminina",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Acessórios",
+      "termo": "relogio",
       "quantidade": 20
     },
     {
@@ -78,6 +87,11 @@
     {
       "categoria": "Alimentos",
       "termo": "chocolate",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Casa",
+      "termo": "utensilios de cozinha",
       "quantidade": 20
     },
     {
@@ -106,58 +120,88 @@
       "quantidade": 20
     },
     {
-      "categoria": "Moda",
+      "categoria": "Moda masculina",
       "termo": "roupas masculinas",
       "quantidade": 20
     },
     {
-      "categoria": "Moda",
-      "termo": "camisetas masculinas",
+      "categoria": "Moda masculina",
+      "termo": "calcas jeans masculinas",
       "quantidade": 20
     },
     {
-      "categoria": "Moda",
+      "categoria": "Moda masculina",
+      "termo": "camisas masculinas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
+      "termo": "jaquetas masculinas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
+      "termo": "roupas masculinas promocao",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
+      "termo": "shorts masculinos",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
+      "termo": "moletons masculinos",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
+      "termo": "cuecas masculinas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
       "termo": "roupas femininas",
       "quantidade": 20
     },
     {
-      "categoria": "Moda",
+      "categoria": "Moda feminina",
       "termo": "vestidos femininos",
       "quantidade": 20
     },
     {
-      "categoria": "Moda",
+      "categoria": "Moda feminina",
       "termo": "blusas femininas",
       "quantidade": 20
     },
     {
-      "categoria": "Moda",
-      "termo": "moda intima",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda",
-      "termo": "pijamas",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda",
-      "termo": "roupas infantis",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda",
-      "termo": "jaquetas e casacos",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda",
+      "categoria": "Moda feminina",
       "termo": "shorts femininos",
       "quantidade": 20
     },
     {
-      "categoria": "Moda",
-      "termo": "camisas masculinas",
+      "categoria": "Moda feminina",
+      "termo": "calcas femininas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
+      "termo": "tenis feminino",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
+      "termo": "sandalias femininas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
+      "termo": "jaquetas femininas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
+      "termo": "pijamas femininos",
       "quantidade": 20
     },
     {
@@ -177,6 +221,11 @@
     },
     {
       "categoria": "Games",
+      "termo": "controle videogame",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Games",
       "termo": "acessorios gamer",
       "quantidade": 20
     },
@@ -191,6 +240,11 @@
       "quantidade": 20
     },
     {
+      "categoria": "Papelaria",
+      "termo": "canetas",
+      "quantidade": 20
+    },
+    {
       "categoria": "Bebês",
       "termo": "produtos para bebe",
       "quantidade": 20
@@ -202,351 +256,333 @@
     },
     {
       "categoria": "Automotivo",
-      "termo": "acessorios automotivos",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Automotivo",
       "termo": "organizadores carro",
       "quantidade": 20
     }
   ],
   "avisos_busca": [
-    "Skincare/serum facial: Erro da API Shopee na busca 'serum facial' após 3 tentativas: error [10000]: System Error",
     "Maquiagem/paleta de sombras: Erro da API Shopee na busca 'paleta de sombras' após 3 tentativas: error [10000]: System Error",
-    "Acessórios/acessorios: Erro da API Shopee na busca 'acessorios' após 3 tentativas: error [10000]: System Error",
-    "Acessórios/relogio: Erro da API Shopee na busca 'relogio' após 3 tentativas: error [10000]: System Error",
-    "Casa/utensilios de cozinha: Erro da API Shopee na busca 'utensilios de cozinha' após 3 tentativas: error [10000]: System Error",
-    "Moda/calcas jeans masculinas: Erro da API Shopee na busca 'calcas jeans masculinas' após 3 tentativas: error [10000]: System Error",
-    "Moda/bermudas masculinas: Erro da API Shopee na busca 'bermudas masculinas' após 3 tentativas: error [10000]: System Error",
-    "Moda/conjuntos femininos: Erro da API Shopee na busca 'conjuntos femininos' após 3 tentativas: error [10000]: System Error",
-    "Moda/tenis casual: Erro da API Shopee na busca 'tenis casual' após 3 tentativas: error [10000]: System Error",
-    "Moda/sandalias: Erro da API Shopee na busca 'sandalias' após 3 tentativas: error [10000]: System Error"
+    "Brinquedos/boneca: Erro da API Shopee na busca 'boneca' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/camisetas masculinas: Erro da API Shopee na busca 'camisetas masculinas' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/bermudas masculinas: Erro da API Shopee na busca 'bermudas masculinas' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/tenis masculino: Erro da API Shopee na busca 'tenis masculino' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/moda masculina casual: Erro da API Shopee na busca 'moda masculina casual' após 3 tentativas: error [10000]: System Error",
+    "Moda feminina/conjuntos femininos: Erro da API Shopee na busca 'conjuntos femininos' após 3 tentativas: error [10000]: System Error",
+    "Moda feminina/saias femininas: Erro da API Shopee na busca 'saias femininas' após 3 tentativas: error [10000]: System Error",
+    "Moda feminina/moda intima feminina: Erro da API Shopee na busca 'moda intima feminina' após 3 tentativas: error [10000]: System Error",
+    "Moda feminina/moda feminina promocao: Erro da API Shopee na busca 'moda feminina promocao' após 3 tentativas: error [10000]: System Error"
   ],
   "produtos": [
     {
-      "id": "22292964139",
-      "nome": "Porta Copo Lata Personalizado Carros Caminhões Uber Ônibus Lancha Barco",
-      "preco": "12.99",
-      "preco_maximo": "17.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu2d6kwsjw4led",
-      "link": "https://s.shopee.com.br/60U9cglELe",
-      "loja": "NACIONAL AUTO PECAS",
-      "avaliacao": "4.9",
-      "vendas": 836,
-      "categoria": "Automotivo"
-    },
-    {
-      "id": "23493581688",
-      "nome": "Suporte Expositor Lego Formula 1 Mercedes W14 Technic 42171",
-      "preco": "19",
-      "preco_maximo": "19",
-      "desconto": 5,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m3pasw3cj1ln0d",
-      "link": "https://s.shopee.com.br/7pvntLHon6",
-      "loja": "3DGarage",
-      "avaliacao": "5",
-      "vendas": 55,
-      "categoria": "Brinquedos"
-    },
-    {
-      "id": "4767979136",
-      "nome": "Batom Líquido Matte 24, 30, 48 horas Vinho, Jabuticaba, Fucsia, Vermelhos, Uva, Nude Rosa Terracota Marrom Max Love",
-      "preco": "17.95",
-      "preco_maximo": "17.97",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mwuba86337k12b",
-      "link": "https://s.shopee.com.br/W9D66lWwK",
-      "loja": "DamaDoPoder",
+      "id": "58216182510",
+      "nome": "Jaqueta Blusa Jogger Masculina com Capuz Para Frio Com Refletivo",
+      "preco": "28.96",
+      "preco_maximo": "79.96",
+      "desconto": 68,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mu26x9gp8q9ve1",
+      "link": "https://s.shopee.com.br/6AnbERyijR",
+      "loja": "VIP ATACADOS LTDA",
       "avaliacao": "4.8",
-      "vendas": 1946,
-      "categoria": "Maquiagem"
+      "vendas": 2049,
+      "categoria": "Moda masculina"
     },
     {
-      "id": "23396710160",
-      "nome": "KIT 3, 6 e 9 Calcinha Feminina Tanga Infantil Juvenil Algodão Macio Ajuste Perfeito Cores Estampas Sortidas",
-      "preco": "15.5",
-      "preco_maximo": "32.9",
-      "desconto": 56,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdw6rpkklibmba",
-      "link": "https://s.shopee.com.br/20y1vlvQga",
-      "loja": "MaxG Store",
-      "avaliacao": "4.6",
-      "vendas": 12002,
-      "categoria": "Moda"
-    },
-    {
-      "id": "47112560746",
-      "nome": "Produtos de Roupa Íntima para Animais de Estimação, Calças Sanitárias, Fraldas Anti-Assédio para Filhotes",
-      "preco": "15.8",
-      "preco_maximo": "19.61",
-      "desconto": 38,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hc-mpp75eoprs3y20",
-      "link": "https://s.shopee.com.br/AUwYytIedV",
-      "loja": "tjshop8.br",
-      "avaliacao": "4.8",
-      "vendas": 117,
-      "categoria": "Pets"
-    },
-    {
-      "id": "52054081014",
-      "nome": "Principia Protetor Solar PS-05 Cor 3.0 c/ 14,5% Mix de Filtros UV + 5% Niacinamida FPS 70 - 30ml",
-      "preco": "49.14",
-      "preco_maximo": "49.14",
-      "desconto": 9,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj22axqzhyip3d",
-      "link": "https://s.shopee.com.br/4VfLpnh6xQ",
-      "loja": "Principia Skincare",
+      "id": "58268688409",
+      "nome": "Camisa Social Masculina Manga Longa Elastano Slim Fit com Botão Tecnológica Casual Festa Igreja Trabalho Casamento",
+      "preco": "44.47",
+      "preco_maximo": "44.47",
+      "desconto": 51,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82583-mtednoj1i8eb2e",
+      "link": "https://s.shopee.com.br/9KkcdbZ2HI",
+      "loja": "LMT atacadista",
       "avaliacao": "4.9",
-      "vendas": 2155,
-      "categoria": "Skincare"
+      "vendas": 4779,
+      "categoria": "Moda masculina"
     },
     {
-      "id": "23094898904",
-      "nome": "Rede Porta Treco Organizador Universal Multiuso Carro Bancos",
-      "preco": "18.99",
-      "preco_maximo": "48.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82613-mm0b85qnuc5eaa",
-      "link": "https://s.shopee.com.br/2gDheYxv7C",
-      "loja": "BAZAR NAIL",
+      "id": "58217409342",
+      "nome": "Camisa Social Masculina Manga Longa Lisa Premium com Elastano Antiamaassante para Trabalho e Festas e LOVE INSIDE",
+      "preco": "39.9",
+      "preco_maximo": "63.9",
+      "desconto": 71,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-msm3ddls89vof9",
+      "link": "https://s.shopee.com.br/9fNT2DXlbO",
+      "loja": "Love Inside",
       "avaliacao": "4.9",
-      "vendas": 759,
-      "categoria": "Automotivo"
+      "vendas": 1271,
+      "categoria": "Moda masculina"
     },
     {
-      "id": "29583062041",
-      "nome": "Compatível com Lego One Piece Minifigura Luffy Robin Sanji Chopper Zoro Mercadoria Figura Boneca Bloco de Construção Bri",
-      "preco": "16.88",
-      "preco_maximo": "32.88",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7renh-m8g5fdfqyff532",
-      "link": "https://s.shopee.com.br/6q3GhVLcos",
-      "loja": "tanmanting.br",
-      "avaliacao": "4.9",
-      "vendas": 71,
-      "categoria": "Brinquedos"
-    },
-    {
-      "id": "22998773883",
-      "nome": "Lip Gloss Volumoso Aumenta Boca Efeito Preenchimento Labial Acido Hialurônico - Lady Beauty",
-      "preco": "15.29",
-      "preco_maximo": "15.3",
-      "desconto": 22,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mewxnqpdn3szbc",
-      "link": "https://s.shopee.com.br/4VfLrSWIpE",
-      "loja": "Fenny Beauty",
+      "id": "20799757649",
+      "nome": "Jaqueta Blusa Jogger Masculina com Capuz Para Frio Com Refletivo",
+      "preco": "28.96",
+      "preco_maximo": "79.96",
+      "desconto": 68,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9xmicgozq6150",
+      "link": "https://s.shopee.com.br/qm4Vy6HPM",
+      "loja": "VIP ATACADOS LTDA",
       "avaliacao": "4.7",
-      "vendas": 540,
-      "categoria": "Maquiagem"
+      "vendas": 2322,
+      "categoria": "Moda masculina"
     },
     {
-      "id": "20197726335",
-      "nome": "Caixa Saco Organizador Cobertor Casaco Guarda Roupa Ecológico Anti-Poeira Umidade Insetos Multiuso",
-      "preco": "13.75",
-      "preco_maximo": "43.99",
-      "desconto": 72,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qu-movdtlncihaa9b",
-      "link": "https://s.shopee.com.br/AAJjd7WkTI",
-      "loja": "Damien Shop_Brasil",
-      "avaliacao": "4.9",
-      "vendas": 1824,
-      "categoria": "Moda"
-    },
-    {
-      "id": "19377108091",
-      "nome": "Colete Para Cães Novo Mini Médio Grande Algodão Mickey Minnie Tank Top Pet Produtos Vestuário",
-      "preco": "12.58",
-      "preco_maximo": "16.83",
-      "desconto": 30,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvep-ley1e6lf7d3cfe",
-      "link": "https://s.shopee.com.br/6q3Gc9Wc4d",
-      "loja": "Tiny pet's house",
-      "avaliacao": "4.8",
-      "vendas": 121,
-      "categoria": "Pets"
-    },
-    {
-      "id": "41727726051",
-      "nome": "Principia Protetor Solar PS-05 Cor 4.0 c/ 14,5% Mix de Filtros UV + 5% Niacinamida FPS 70 - 30ml",
-      "preco": "49.14",
-      "preco_maximo": "49.14",
-      "desconto": 9,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjho9yi6zl6r36",
-      "link": "https://s.shopee.com.br/3qPf2ZjeJM",
-      "loja": "Principia Skincare",
-      "avaliacao": "4.9",
-      "vendas": 2104,
-      "categoria": "Skincare"
-    },
-    {
-      "id": "23799389823",
-      "nome": "Rede Porta Treco Organizador Universal Multiuso Carro Bancos",
-      "preco": "18.99",
-      "preco_maximo": "48.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mlyzorfl95ac71",
-      "link": "https://s.shopee.com.br/2qX7qrxHmF",
-      "loja": "JJBAZAR",
-      "avaliacao": "4.9",
-      "vendas": 717,
-      "categoria": "Automotivo"
-    },
-    {
-      "id": "22893971630",
-      "nome": "Batom Lipstick KOLOSS - CORES VARIADAS",
-      "preco": "19.25",
-      "preco_maximo": "19.25",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a1-mevzjvmi6vpi47",
-      "link": "https://s.shopee.com.br/qm3UikGGU",
-      "loja": "CELEIRO MIX",
-      "avaliacao": "4.9",
-      "vendas": 1428,
-      "categoria": "Maquiagem"
-    },
-    {
-      "id": "22894353600",
-      "nome": "Calcinha Short Modeladora de Barriga Enchimento de Glúteos Levanta Bumbum Cor preta e bege",
-      "preco": "37.9",
-      "preco_maximo": "77.9",
+      "id": "21498313388",
+      "nome": "Calça Jeans Baggy Balão Reta Masculina Preta Boca Larga 100% Jeans Bag Sk8 Streetwear Tecido Premium",
+      "preco": "74.19",
+      "preco_maximo": "74.25",
       "desconto": 62,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mmbqmnkhlvk6e5",
-      "link": "https://s.shopee.com.br/3LTPUZIh0L",
-      "loja": "Shop MRC",
-      "avaliacao": "4.7",
-      "vendas": 5339,
-      "categoria": "Moda"
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mnbkltfxga2o29",
+      "link": "https://s.shopee.com.br/6VQRGI0GGr",
+      "loja": "Alvemi",
+      "avaliacao": "4.8",
+      "vendas": 2740,
+      "categoria": "Moda masculina"
     },
     {
-      "id": "58264942900",
-      "nome": "QUIRERA MILHO ATE 20KG FINA, MEDIA OU GROSSA PARA ALIMENTAÇÃO ANIMAL - PRODUTO PREMIUM, LIMPO E PENEIRADO",
-      "preco": "20.69",
-      "preco_maximo": "61.89",
-      "desconto": 17,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mr1uzbdu7k7b8f",
-      "link": "https://s.shopee.com.br/AKd8maJHyS",
-      "loja": "Agro Giovana",
+      "id": "20198142300",
+      "nome": "Kit 3 4 ou 6 Bermudas Dry Fit Masculina com Refletivo Short Esportivo para Corrida Academia Caminhada e Treino",
+      "preco": "43.96",
+      "preco_maximo": "79.96",
+      "desconto": 55,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mua487oevgn70b",
+      "link": "https://s.shopee.com.br/9V42rd0K3M",
+      "loja": "POLO X LTDA",
+      "avaliacao": "4.8",
+      "vendas": 4019,
+      "categoria": "Moda masculina"
+    },
+    {
+      "id": "22494882954",
+      "nome": "Kit 2 Bermuda Tactel Shorts Masculino Plus Size Básico Liso Academia Cordão Praia Mauricinho P XG",
+      "preco": "29.78",
+      "preco_maximo": "31.78",
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mlm89h54gu1389",
+      "link": "https://s.shopee.com.br/6L715oCNTj",
+      "loja": "EDYBOY",
+      "avaliacao": "4.8",
+      "vendas": 5294,
+      "categoria": "Moda masculina"
+    },
+    {
+      "id": "23798866617",
+      "nome": "Kit 06 Bermudas Masculinas Básicas - DryFit - Malha Leve e Confortável - Pronta Entrega Origins",
+      "preco": "79.99",
+      "preco_maximo": "79.99",
+      "desconto": 60,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gj-me9d1zs5u680c8",
+      "link": "https://s.shopee.com.br/9V42poFAcf",
+      "loja": "ORIGIN'S GMS",
+      "avaliacao": "4.8",
+      "vendas": 2587,
+      "categoria": "Moda masculina"
+    },
+    {
+      "id": "56707775943",
+      "nome": "Sandália Rasteirinha Trançada Feminina Confortável Ajustável Antiderrapante Rasteira Chique Diversas Cores",
+      "preco": "27.8",
+      "preco_maximo": "27.8",
+      "desconto": 72,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mmaw4jlwczr8ed",
+      "link": "https://s.shopee.com.br/2VuIrpwJir",
+      "loja": "Charme Calçados Atacado",
+      "avaliacao": "4.8",
+      "vendas": 7234,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "22697383155",
+      "nome": "Calça Pantalona Feminina Cintura Alta  Com Bolso Tecido Duna",
+      "preco": "32.99",
+      "preco_maximo": "32.99",
+      "desconto": 70,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg76rg2cd98ndb",
+      "link": "https://s.shopee.com.br/qm4slKBQ1",
+      "loja": "ElisJeans",
+      "avaliacao": "4.7",
+      "vendas": 8700,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "44451988896",
+      "nome": "Calça Pantalona Alfaiataria Premium Com Bolso PROMOÇÃO",
+      "preco": "26.9",
+      "preco_maximo": "47.9",
+      "desconto": 79,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma4qg4onmdjb35",
+      "link": "https://s.shopee.com.br/BWO5XMilx",
+      "loja": "valiosa fashion moda",
+      "avaliacao": "4.7",
+      "vendas": 3524,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "58203349918",
+      "nome": "Sandália Feminina Chinelos de Praia Com Enfeites Luxo Confortável Eva",
+      "preco": "32.99",
+      "preco_maximo": "34.99",
+      "desconto": 74,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjipn5aiikuef0",
+      "link": "https://s.shopee.com.br/1CxtF5pnK",
+      "loja": "Tengfei Importadora",
       "avaliacao": "4.9",
-      "vendas": 160,
+      "vendas": 2022,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "22096426333",
+      "nome": "Calça Mom Jeans Cintura Alta Feminina Levanta Bumbum",
+      "preco": "69.99",
+      "preco_maximo": "69.99",
+      "desconto": 59,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-ljslqk9dk3s673",
+      "link": "https://s.shopee.com.br/1gLBsIH0j8",
+      "loja": "OxeanJeans",
+      "avaliacao": "4.8",
+      "vendas": 5569,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "8450389973",
+      "nome": "Calça Jeans feminina Wide Leg Marmorizada Pantalona boca larga - cintura alta premium",
+      "preco": "46.36",
+      "preco_maximo": "79.9",
+      "desconto": 57,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m91s7xnkurll6b",
+      "link": "https://s.shopee.com.br/1LiLTgIHP2",
+      "loja": "soberano´s closet",
+      "avaliacao": "4.7",
+      "vendas": 6998,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "58203391596",
+      "nome": "pronta entrega envio imediato Sandália Saltinho 4 cm Tira de Strass Brilho  Calce Fácil Confortável elegante dia a dia",
+      "preco": "41.57",
+      "preco_maximo": "41.57",
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjj7whhr045f82",
+      "link": "https://s.shopee.com.br/1W1lJBcrXV",
+      "loja": "finnaflorr",
+      "avaliacao": "4.8",
+      "vendas": 10115,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "58255498231",
+      "nome": "Sandália Macia Feminina Ideal Para Conforto Diário Leve",
+      "preco": "14.99",
+      "preco_maximo": "22.99",
+      "desconto": 70,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259i-mum5nk2x8dmv1c",
+      "link": "https://s.shopee.com.br/9fNT2C7lyM",
+      "loja": "Martins Chinelos",
+      "avaliacao": "4.9",
+      "vendas": 1864,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "23497445091",
+      "nome": "Controle De Xbox 360 ou Play Com Fio Usb Para Video Game e PC/ Fat E Pc Joystick Jogo",
+      "preco": "28.99",
+      "preco_maximo": "59.99",
+      "desconto": 14,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-moof26dgjbbabd",
+      "link": "https://s.shopee.com.br/9pgslxRNmj",
+      "loja": "@VILLOX ",
+      "avaliacao": "4.8",
+      "vendas": 329,
+      "categoria": "Games"
+    },
+    {
+      "id": "53860913320",
+      "nome": "Kit 10 | 20 | 30 Mini Frasco Pet 30 Ml Flip Top - Frasquinho para Produto",
+      "preco": "20.9",
+      "preco_maximo": "37.5",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-moibo1z1kxl2f2",
+      "link": "https://s.shopee.com.br/6AnZovZ9QZ",
+      "loja": "AROMAZIA ESSENCIAS",
+      "avaliacao": "4.9",
+      "vendas": 193,
       "categoria": "Pets"
     },
     {
-      "id": "58252642051",
-      "nome": "Protetor Solar Bastão Sallve Antimanchas com Cor Fps 90",
-      "preco": "76.89",
-      "preco_maximo": "76.89",
+      "id": "42333046944",
+      "nome": "Simple Organic Ultra Sérum Niacinamida",
+      "preco": "69",
+      "preco_maximo": "69",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv0-mj1glakhaqyo27",
-      "link": "https://s.shopee.com.br/7pvnnvUQCG",
-      "loja": "Droga Mais Store",
-      "avaliacao": "4.9",
-      "vendas": 1656,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mraccemjjsw5e8",
+      "link": "https://s.shopee.com.br/80FE1soBHU",
+      "loja": "Simple Organic",
+      "avaliacao": "5",
+      "vendas": 1049,
       "categoria": "Skincare"
     },
     {
-      "id": "23917160460",
-      "nome": "Batom Matte Líquido 24  30 48 horas Max Love Escolha as Cores Promoção Batons Vinho Vermelho Rosa Nude",
-      "preco": "17.97",
-      "preco_maximo": "17.99",
+      "id": "19042230029",
+      "nome": "Chave Torx T8 Com Furo para abrir videogame e controle",
+      "preco": "14.9",
+      "preco_maximo": "26.9",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-muo35xwamcqrb0",
-      "link": "https://s.shopee.com.br/LpmtnmAHJ",
-      "loja": "DamaDoPoder",
-      "avaliacao": "4.8",
-      "vendas": 1501,
-      "categoria": "Maquiagem"
-    },
-    {
-      "id": "50559340138",
-      "nome": "Short Feminino Plus Size Linho Bermuda Cintura Alta GG G1 G2 G3 Com Bolsos Casual Conforto Verão",
-      "preco": "32.5",
-      "preco_maximo": "32.5",
-      "desconto": 59,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mnd7p59c5tdt8c",
-      "link": "https://s.shopee.com.br/4fyn51DcIj",
-      "loja": "ENCANTO PINK",
-      "avaliacao": "4.7",
-      "vendas": 6223,
-      "categoria": "Moda"
-    },
-    {
-      "id": "22593235441",
-      "nome": "MecPet Bandeja Sanitária Gato Kit Completo Comedouro E Pá Produto Novo",
-      "preco": "12.99",
-      "preco_maximo": "12.99",
-      "desconto": 7,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mu96pywphfyb6b",
-      "link": "https://s.shopee.com.br/6VQQDXXskb",
-      "loja": "Graneleiro",
-      "avaliacao": "4.7",
-      "vendas": 302,
-      "categoria": "Pets"
-    },
-    {
-      "id": "20497918856",
-      "nome": "Batom Balm Flor De Cristal Rosa Luxo - Brilho Molhado - Super Hidratante Com Longa Duração",
-      "preco": "14.99",
-      "preco_maximo": "14.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdjtckp2ajll3f",
-      "link": "https://s.shopee.com.br/1BOttKizaW",
-      "loja": "TALINDA COSMETICOS",
-      "avaliacao": "4.7",
-      "vendas": 492,
-      "categoria": "Maquiagem"
-    },
-    {
-      "id": "44809598956",
-      "nome": "10 Calcinhas Infantil Menina Moça Confortáveis Forro de Algodão Dia a Dia Promoção",
-      "preco": "25.89",
-      "preco_maximo": "33.49",
-      "desconto": 48,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mnkkbbtiq8lgfd",
-      "link": "https://s.shopee.com.br/A00JSUvMuE",
-      "loja": "Fashion_4you",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lz5ar8v1twld94",
+      "link": "https://s.shopee.com.br/9fNSZeS17g",
+      "loja": "AJDTECH",
       "avaliacao": "4.9",
-      "vendas": 8140,
-      "categoria": "Moda"
+      "vendas": 392,
+      "categoria": "Games"
     },
     {
-      "id": "23098883298",
+      "id": "23994396421",
       "nome": "Gato Molas Brinquedos Corda Tubulação Com Pena Primavera Elástico Brinquedo Do Interativo Coçar Pet Catnip Produtos gato",
       "preco": "11.6",
-      "preco_maximo": "43.2",
-      "desconto": 14,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mehd4mpjhszmf7",
-      "link": "https://s.shopee.com.br/9fNRzMLpKO",
-      "loja": "HUIZAI.BR",
+      "preco_maximo": "34.2",
+      "desconto": 5,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mer8ec81z4sg09",
+      "link": "https://s.shopee.com.br/5frJE0b3RU",
+      "loja": "HR BAZAR",
       "avaliacao": "4.9",
-      "vendas": 116,
+      "vendas": 126,
       "categoria": "Pets"
     },
     {
-      "id": "22497323916",
-      "nome": "Blusa Regata Feminina Alça Larga Grossa Duna Regata Lisa Básica Elegante",
-      "preco": "19.6",
-      "preco_maximo": "49",
-      "desconto": 60,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mu19xwn7c4che5",
-      "link": "https://s.shopee.com.br/6fjrSdKol2",
-      "loja": "lindamarcasstore",
-      "avaliacao": "4.7",
-      "vendas": 5396,
-      "categoria": "Moda"
+      "id": "23299431366",
+      "nome": "Video Game Stick 4K Original 64G - 10.000 Jogos e Controle Sem Fio***Leia o anúncio",
+      "preco": "119.9",
+      "preco_maximo": "119.9",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mn1k0vzq38jkc9",
+      "link": "https://s.shopee.com.br/7VIxPPgOhS",
+      "loja": "EJRSTORE",
+      "avaliacao": "4.6",
+      "vendas": 378,
+      "categoria": "Games"
     },
     {
-      "id": "22597732076",
-      "nome": "MecPet Caixa de Transporte para Gato e Cão Porte Pequeno Filhote N.0 Resistente Acolchoada - Conforto e Segurança para seu PET Produto Novo",
-      "preco": "24.99",
-      "preco_maximo": "25.9",
-      "desconto": 4,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7qvdp-lia6w01x3nxz54",
-      "link": "https://s.shopee.com.br/6L701EYW5Y",
-      "loja": "Graneleiro",
-      "avaliacao": "4.5",
-      "vendas": 466,
+      "id": "23494410388",
+      "nome": "10 Garrafas PET 2 LITROS Plástica PCO 38mm para Produtos de Limpeza, Alimentos e Líquidos",
+      "preco": "40.5",
+      "preco_maximo": "40.5",
+      "desconto": 10,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mwvx7tobtq0xa3",
+      "link": "https://s.shopee.com.br/A00INyKYeQ",
+      "loja": "primusembalagens",
+      "avaliacao": "4.8",
+      "vendas": 34,
+      "categoria": "Pets"
+    },
+    {
+      "id": "58201756833",
+      "nome": "Areia de Banho para Hamster e Chinchila Quartzo Lavado Pet Higiênica Controle de Odores",
+      "preco": "10",
+      "preco_maximo": "30",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi37yfr4cb9f12",
+      "link": "https://s.shopee.com.br/9pgsBfLBzR",
+      "loja": "Aquacommerce",
+      "avaliacao": "4.9",
+      "vendas": 22,
       "categoria": "Pets"
     }
   ]
