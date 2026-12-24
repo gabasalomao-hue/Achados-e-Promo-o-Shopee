@@ -149,9 +149,13 @@ def criar_mensagem(oferta):
 def carregar_historico():
     try:
         with open(HISTORICO, "r", encoding="utf-8") as f:
-            return set(str(x) for x in json.load(f))
-    except FileNotFoundError:
-        return set()
+            dados = json.load(f)
+            # Mantém a ordem: o item mais antigo fica no começo.
+            if isinstance(dados, list):
+                return [str(x) for x in dados]
+            return []
+    except (FileNotFoundError, json.JSONDecodeError):
+        return []
 
 def main():
     if not APP_ID or not APP_SECRET:
@@ -183,11 +187,10 @@ def main():
         raise RuntimeError("Nenhuma oferta foi encontrada. Catálogo anterior preservado. " +
                            " | ".join(erros_busca[:3]))
 
-    ja_exibidos = carregar_historico()
+    historico = carregar_historico()
+    posicao_historico = {item_id: i for i, item_id in enumerate(historico)}
     candidatos = []
     for item_id, (p, categoria) in por_id.items():
-        if item_id in ja_exibidos:
-            continue
         candidatos.append({
             "id": item_id,
             "nome": p.get("productName") or "Oferta da Shopee",
@@ -202,37 +205,48 @@ def main():
             "categoria": categoria,
         })
 
-    candidatos.sort(key=pontuar, reverse=True)
     por_categoria = {}
     for oferta in candidatos:
         por_categoria.setdefault(oferta["categoria"], []).append(oferta)
 
+    # Em cada categoria, ofertas nunca exibidas têm prioridade. Quando a
+    # busca não traz novidades, reutilizamos primeiro as mais antigas do
+    # histórico, em vez de deixar o catálogo vazio ou preso a uma categoria.
+    for cat, itens in por_categoria.items():
+        itens.sort(key=lambda o: (
+            o["id"] in posicao_historico,
+            posicao_historico.get(o["id"], -1),
+            -pontuar(o),
+        ))
+
     escolhidos = []
+    ids_escolhidos = set()
     contagem = {cat: 0 for cat in por_categoria}
+    categorias_ordenadas = [cat for cat in BUSCAS if cat in por_categoria]
 
-    # Reserva espaço para moda masculina e feminina antes de distribuir
-    # as demais categorias, evitando que beleza/tecnologia dominem o catálogo.
-    for cat in ("Moda masculina", "Moda feminina"):
-        for oferta in por_categoria.get(cat, [])[:8]:
-            escolhidos.append(oferta)
-            contagem[cat] += 1
-
-    categorias_ordenadas = sorted(c for c in por_categoria
-                                  if c not in ("Moda masculina", "Moda feminina"))
-    rodada = 0
+    # Rodízio equilibrado: no máximo 4 itens por categoria por catálogo.
+    # Assim, roupas masculinas + femininas não podem ocupar mais de 8 das
+    # 40 vagas quando há ofertas disponíveis nas demais categorias.
     while len(escolhidos) < LIMITE_CATALOGO:
         adicionou = False
         for cat in categorias_ordenadas:
-            itens = por_categoria[cat]
-            if rodada < len(itens) and contagem[cat] < LIMITE_POR_CATEGORIA:
-                escolhidos.append(itens[rodada])
-                contagem[cat] += 1
-                adicionou = True
-                if len(escolhidos) >= LIMITE_CATALOGO:
-                    break
+            if contagem[cat] >= LIMITE_POR_CATEGORIA:
+                continue
+            oferta = next(
+                (item for item in por_categoria[cat]
+                 if item["id"] not in ids_escolhidos),
+                None,
+            )
+            if oferta is None:
+                continue
+            escolhidos.append(oferta)
+            ids_escolhidos.add(oferta["id"])
+            contagem[cat] += 1
+            adicionou = True
+            if len(escolhidos) >= LIMITE_CATALOGO:
+                break
         if not adicionou:
             break
-        rodada += 1
 
     if not escolhidos:
         raise RuntimeError("Não há produtos inéditos nesta rodada. O catálogo anterior foi preservado para evitar repetidos.")
@@ -250,11 +264,17 @@ def main():
         f.write(("\n\n" + ("—" * 32) + "\n\n").join(mensagens))
     with open(ARQUIVO_JSON, "w", encoding="utf-8") as f:
         json.dump(dados, f, ensure_ascii=False, indent=2)
-    ja_exibidos.update(o["id"] for o in escolhidos)
+    historico_atualizado = [item_id for item_id in historico
+                            if item_id not in ids_escolhidos]
+    historico_atualizado.extend(o["id"] for o in escolhidos)
+    # Janela de memória para evitar repetição frequente sem bloquear ofertas
+    # para sempre quando uma categoria tiver poucas novidades.
+    historico_atualizado = historico_atualizado[-1000:]
     with open(HISTORICO, "w", encoding="utf-8") as f:
-        json.dump(sorted(ja_exibidos), f, ensure_ascii=False, indent=2)
+        json.dump(historico_atualizado, f, ensure_ascii=False, indent=2)
 
     print(f"Catálogo preparado: {len(escolhidos)} produtos em {len(dados['categorias'])} categorias.")
+    print("Distribuição: " + ", ".join(f"{cat}: {qtd}" for cat, qtd in contagem.items() if qtd))
     print("Categorias: " + ", ".join(dados["categorias"]))
     print("Nenhuma mensagem foi enviada ao WhatsApp.")
 
