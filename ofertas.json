@@ -1,8 +1,7 @@
 {
-  "atualizado_em": "2026-12-24T01:39:25.576205+00:00",
-  "total": 17,
+  "atualizado_em": "2026-12-24T02:32:01.805944+00:00",
+  "total": 16,
   "categorias": [
-    "Games",
     "Moda feminina",
     "Moda masculina"
   ],
@@ -10,11 +9,6 @@
     {
       "categoria": "Skincare",
       "termo": "skincare",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Skincare",
-      "termo": "protetor solar facial",
       "quantidade": 20
     },
     {
@@ -69,7 +63,7 @@
     },
     {
       "categoria": "Acessórios",
-      "termo": "relogio",
+      "termo": "bolsa feminina",
       "quantidade": 20
     },
     {
@@ -119,6 +113,11 @@
     },
     {
       "categoria": "Moda masculina",
+      "termo": "roupas masculinas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
       "termo": "camisetas masculinas",
       "quantidade": 20
     },
@@ -149,7 +148,17 @@
     },
     {
       "categoria": "Moda masculina",
+      "termo": "roupas masculinas promocao",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
       "termo": "shorts masculinos",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
+      "termo": "moletons masculinos",
       "quantidade": 20
     },
     {
@@ -184,6 +193,11 @@
     },
     {
       "categoria": "Moda feminina",
+      "termo": "shorts femininos",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
       "termo": "saias femininas",
       "quantidade": 20
     },
@@ -195,6 +209,11 @@
     {
       "categoria": "Moda feminina",
       "termo": "tenis feminino",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
+      "termo": "sandalias femininas",
       "quantidade": 20
     },
     {
@@ -214,17 +233,12 @@
     },
     {
       "categoria": "Moda feminina",
-      "termo": "moda feminina promocao",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda feminina",
       "termo": "bolsas femininas",
       "quantidade": 20
     },
     {
       "categoria": "Fitness",
-      "termo": "fitness",
+      "termo": "academia",
       "quantidade": 20
     },
     {
@@ -254,11 +268,6 @@
     },
     {
       "categoria": "Papelaria",
-      "termo": "material escolar",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Papelaria",
       "termo": "canetas",
       "quantidade": 20
     },
@@ -284,236 +293,221 @@
     }
   ],
   "avisos_busca": [
+    "Skincare/protetor solar facial: Erro da API Shopee na busca 'protetor solar facial' após 3 tentativas: error [10000]: System Error",
     "Maquiagem/paleta de sombras: Erro da API Shopee na busca 'paleta de sombras' após 3 tentativas: error [10000]: System Error",
-    "Acessórios/bolsa feminina: Erro da API Shopee na busca 'bolsa feminina' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/roupas masculinas: Erro da API Shopee na busca 'roupas masculinas' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/roupas masculinas promocao: Erro da API Shopee na busca 'roupas masculinas promocao' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/moletons masculinos: Erro da API Shopee na busca 'moletons masculinos' após 3 tentativas: error [10000]: System Error",
-    "Moda feminina/shorts femininos: Erro da API Shopee na busca 'shorts femininos' após 3 tentativas: error [10000]: System Error",
-    "Moda feminina/sandalias femininas: Erro da API Shopee na busca 'sandalias femininas' após 3 tentativas: error [10000]: System Error",
-    "Fitness/academia: Erro da API Shopee na busca 'academia' após 3 tentativas: error [10000]: System Error"
+    "Acessórios/relogio: Erro da API Shopee na busca 'relogio' após 3 tentativas: error [10000]: System Error",
+    "Moda feminina/moda feminina promocao: Erro da API Shopee na busca 'moda feminina promocao' após 3 tentativas: error [10000]: System Error",
+    "Fitness/fitness: Erro da API Shopee na busca 'fitness' após 3 tentativas: error [10000]: System Error",
+    "Papelaria/material escolar: Erro da API Shopee na busca 'material escolar' após 3 tentativas: error [10000]: System Error"
   ],
   "produtos": [
     {
-      "id": "58254860002",
-      "nome": "Óculos de Sol Masculino Casual com Proteção UV e Visual Estiloso",
-      "preco": "17.9",
-      "preco_maximo": "29.9",
-      "desconto": 86,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkhdddqhzytd1d",
-      "link": "https://s.shopee.com.br/8AYfbmvBnb",
-      "loja": "AERO ADVENTURE",
+      "id": "22897647269",
+      "nome": "Kit com 10 ou 5 Cuecas Boxer LISAS Adulto Envio Imediato microfibra cores variadas",
+      "preco": "34.97",
+      "preco_maximo": "59.97",
+      "desconto": 56,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ly194p3n5px293",
+      "link": "https://s.shopee.com.br/AUwaO4DB6t",
+      "loja": "AB STORE - ME",
       "avaliacao": "4.6",
-      "vendas": 2625,
+      "vendas": 4023,
       "categoria": "Moda masculina"
     },
     {
-      "id": "19398988461",
-      "nome": "Camiseta Infantil Menino Básica Lisa Manga Curta Roupa Masculino Criança Blusa Algodão Casual Verão Escolar Kids L12",
-      "preco": "12.9",
-      "preco_maximo": "22.9",
-      "desconto": 69,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mmup00e7c54w36",
-      "link": "https://s.shopee.com.br/9KkczvqkQw",
-      "loja": "Poloinfantil.store",
+      "id": "18799096812",
+      "nome": "Tenis Casual Infantil Masculino Funfy Menino 3475 Confortável e Leve.",
+      "preco": "42.99",
+      "preco_maximo": "42.99",
+      "desconto": 46,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m04t7ueqidex9e",
+      "link": "https://s.shopee.com.br/9V43CEq75z",
+      "loja": "Funfy",
       "avaliacao": "4.9",
-      "vendas": 3278,
+      "vendas": 4119,
       "categoria": "Moda masculina"
     },
     {
-      "id": "20499758787",
-      "nome": "Cinto Tático Masculino Nylon Ajustável Fivela Automática Militar Resistente Esportivo",
-      "preco": "12.99",
-      "preco_maximo": "14.99",
-      "desconto": 87,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82607-mjerq84h6pl04f",
-      "link": "https://s.shopee.com.br/9pgtaqoqQ1",
-      "loja": "Alex.store",
-      "avaliacao": "4.7",
-      "vendas": 948,
-      "categoria": "Moda masculina"
-    },
-    {
-      "id": "22494314914",
-      "nome": "Tênis Meia Adulto Unissex – Ideal para Caminhada e Dia a Dia – 34 ao 43",
-      "preco": "19.8",
-      "preco_maximo": "41.9",
-      "desconto": 72,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mddthnih4dmpa3",
-      "link": "https://s.shopee.com.br/2BHSShbB1m",
-      "loja": "Platina Shoes",
-      "avaliacao": "4.8",
-      "vendas": 1920,
-      "categoria": "Moda masculina"
-    },
-    {
-      "id": "23699354590",
-      "nome": "Tênis Masculino Casual Branco Dia a Dia Confortável Premium | Promoção",
-      "preco": "38.9",
+      "id": "21598330491",
+      "nome": "Conjunto Infantil Masculino De Verão - Camiseta + Bermuda Veste De 2 Ao 12 Anos",
+      "preco": "29.9",
       "preco_maximo": "49.9",
-      "desconto": 57,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu8-ml3h6soz65fke2",
-      "link": "https://s.shopee.com.br/BWO51in5a",
-      "loja": "julioshoes2",
-      "avaliacao": "4.8",
-      "vendas": 4569,
-      "categoria": "Moda masculina"
-    },
-    {
-      "id": "51417153718",
-      "nome": "Camiseta Masculino Light T-shirt Insider",
-      "preco": "115.29",
-      "preco_maximo": "115.29",
-      "desconto": 39,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259c-mslhqjs9rqip42",
-      "link": "https://s.shopee.com.br/AAJjeiwGxL",
-      "loja": "INSIDER",
+      "desconto": 40,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-mtt0qna1cpaa97",
+      "link": "https://s.shopee.com.br/7VIyTp6QN5",
+      "loja": "KJ Company",
       "avaliacao": "4.9",
-      "vendas": 20765,
+      "vendas": 5845,
       "categoria": "Moda masculina"
     },
     {
-      "id": "17192537739",
-      "nome": "Kit Cueca Samba Canção Masculino Pijama Masculino de Dormir Liganete Lisa Estampada Short de Dormir",
-      "preco": "32.98",
-      "preco_maximo": "46.98",
-      "desconto": 53,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnj7zuiw3uzt3b",
-      "link": "https://s.shopee.com.br/5qAkpUUwa3",
-      "loja": "USE AD LINGERIE ",
-      "avaliacao": "4.7",
-      "vendas": 4533,
-      "categoria": "Moda masculina"
-    },
-    {
-      "id": "22998237719",
-      "nome": "Calça Masculina Jogger Poliamida C/Elastano Esportiva Academia Slim Treino",
-      "preco": "36.75",
-      "preco_maximo": "61.97",
-      "desconto": 54,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mvnuhd7qtnuq48",
-      "link": "https://s.shopee.com.br/9pgtEQDtwl",
-      "loja": "Bliss Femme",
-      "avaliacao": "4.9",
-      "vendas": 2575,
-      "categoria": "Moda masculina"
-    },
-    {
-      "id": "22099485684",
-      "nome": "Saia Midi Feminino Evase Gode Couro Fake Moda Evangelica Cintura Alta Moderno",
-      "preco": "41",
-      "preco_maximo": "42",
-      "desconto": 59,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mo2y0ex7gah042",
-      "link": "https://s.shopee.com.br/8Ks5tKqrcj",
-      "loja": "ELIZABETH MODAS",
-      "avaliacao": "4.9",
-      "vendas": 4795,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "23397278280",
-      "nome": "Kit Sutiã TOMARA Que CAIA 03 Tiras Detalhes Com Bojo Não Marca Moda Slim Forrado Push Up Confortável",
-      "preco": "18.09",
-      "preco_maximo": "30.9",
-      "desconto": 66,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrcf00mejtvq4d",
-      "link": "https://s.shopee.com.br/6fjruJIKYm",
-      "loja": "LUEGA MODA ÍNTIMA",
-      "avaliacao": "4.7",
-      "vendas": 4557,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "40222122589",
-      "nome": "Kit Calcinhas Cinta Modeladora Suplex Plus Size Pós Parto e Cirúrgico Alta Pressão Moda Intima",
-      "preco": "26.98",
-      "preco_maximo": "49.98",
-      "desconto": 66,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824h7-mf6s8t2302ktb5",
-      "link": "https://s.shopee.com.br/9pgtg86H8B",
-      "loja": "Rosa de Mello Atacado & Varejo",
-      "avaliacao": "4.7",
-      "vendas": 4221,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "58254977142",
-      "nome": "Camiseta Feminina Algodão 30.1 Premium Moda Gringa Blusinha Street Fashion Slim Fit Casual",
-      "preco": "19.99",
-      "preco_maximo": "23.9",
-      "desconto": 67,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztj-mkjrao3naps256",
-      "link": "https://s.shopee.com.br/30qZ5tYmCV",
-      "loja": "Gota de ouro ",
-      "avaliacao": "4.7",
-      "vendas": 3904,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "22198485684",
-      "nome": "Conjunto Gringa Femenino Langerie Sensual Renda Sem Bojo Meia Taça Com Aro+Calcinha String Regulável Forro 100% Algodão",
-      "preco": "19.9",
-      "preco_maximo": "25.16",
-      "desconto": 60,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mesp1s76gikia7",
-      "link": "https://s.shopee.com.br/40j6HjqYY0",
-      "loja": "MGK Lingerie",
-      "avaliacao": "4.8",
-      "vendas": 4452,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "22693723415",
-      "nome": "Biquini Feminino Marquinha De Fita Com Regulagem Latral  Cortininha Sem Bojo Simples Praia",
-      "preco": "24.99",
-      "preco_maximo": "24.99",
-      "desconto": 64,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6dwi03rhqhz08",
-      "link": "https://s.shopee.com.br/50bdTZmkWA",
-      "loja": "Glam Chicc",
-      "avaliacao": "4.6",
-      "vendas": 5208,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "58263753315",
-      "nome": "Kit 6 Peças 3 Conjuntos de Roupa Infantil Menina Verão Feminino",
+      "id": "58207922771",
+      "nome": "tenis marts kn feminino e masculino skate preto branco casual",
       "preco": "49.9",
-      "preco_maximo": "74.9",
+      "preco_maximo": "79.9",
       "desconto": 62,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mqbx9jyaolc0c9",
-      "link": "https://s.shopee.com.br/3B9zICtjF1",
-      "loja": "Mundo Madê Kids",
-      "avaliacao": "4.8",
-      "vendas": 3830,
-      "categoria": "Moda feminina"
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdp9xzjgpsc937",
+      "link": "https://s.shopee.com.br/3g6GFyVoAx",
+      "loja": "⎣○ja d○s ⊤℮ηɪs",
+      "avaliacao": "4.9",
+      "vendas": 1171,
+      "categoria": "Moda masculina"
     },
     {
-      "id": "56761958115",
-      "nome": "Vestido Longo Feminino Midi Frente Unica Costa Nua de Festa Casamento Madrinha Formatura Branco Plus Size",
-      "preco": "29.99",
-      "preco_maximo": "59.92",
-      "desconto": 62,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mpa71g3cy4nad0",
-      "link": "https://s.shopee.com.br/qm4Vth13w",
-      "loja": "GRA JEANS OFICIAL",
+      "id": "56165155120",
+      "nome": "Kit 10, 5, 3 Cueca Masculina Box Adulto Microfibra Anatômica Respirável Secagem Rápida",
+      "preco": "26.89",
+      "preco_maximo": "59.89",
+      "desconto": 55,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mtqy8jfe0k5f9c",
+      "link": "https://s.shopee.com.br/5frKdBVZv0",
+      "loja": "HeyBox­­",
       "avaliacao": "4.8",
-      "vendas": 3809,
-      "categoria": "Moda feminina"
+      "vendas": 2182,
+      "categoria": "Moda masculina"
     },
     {
-      "id": "22098458381",
-      "nome": "2025 NOVO Vídeo Game Stick M15 Pro 4k 64gb Hdmi Com 2 Controles Se Fio +20mil Jogos",
-      "preco": "158.96",
-      "preco_maximo": "158.96",
-      "desconto": 43,
-      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfh0-m94n00wc1dw1f0",
-      "link": "https://s.shopee.com.br/60U9cem6kJ",
-      "loja": "HerberT Eletrônico",
+      "id": "22997292672",
+      "nome": "M Protetor De Sapato Calçado Silicone Impermeável Para Chuva Tênis Antiderrapante Reutilizável",
+      "preco": "12.99",
+      "preco_maximo": "12.99",
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztx-mkm3m4hen9xf29",
+      "link": "https://s.shopee.com.br/2Lasf0aXgn",
+      "loja": "1000 Coisas Variedades",
+      "avaliacao": "4.5",
+      "vendas": 5638,
+      "categoria": "Moda masculina"
+    },
+    {
+      "id": "22194903369",
+      "nome": "Conjunto Moletom Unissex Paris Calça e Blusa Com Capuz Bolso Canguru Masculino Feminino Algodão",
+      "preco": "67.9",
+      "preco_maximo": "99.9",
+      "desconto": 64,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mlpajp7cynlxfb",
+      "link": "https://s.shopee.com.br/1CxslHssW",
+      "loja": "Guwon Oficial ",
+      "avaliacao": "4.8",
+      "vendas": 1130,
+      "categoria": "Moda masculina"
+    },
+    {
+      "id": "58216012662",
+      "nome": "Kit 3 Camisas Masculinas 100% Algodão Premium Camiseta Moda Casual Paris Moda Verão Saida de fabrica",
+      "preco": "67.89",
+      "preco_maximo": "67.89",
+      "desconto": 38,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-mrrzhou4ak1zbd",
+      "link": "https://s.shopee.com.br/6L715gArjg",
+      "loja": "BL BASIC OFICIAL",
+      "avaliacao": "4.8",
+      "vendas": 5608,
+      "categoria": "Moda masculina"
+    },
+    {
+      "id": "42982612738",
+      "nome": "Blusa Feminina Gola Polo Ribana Canelada Premium Elegante Casual Estilosa",
+      "preco": "28.99",
+      "preco_maximo": "49.5",
+      "desconto": 69,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mqowz34schkx16",
+      "link": "https://s.shopee.com.br/3g6Ft7WEqZ",
+      "loja": "Classica Store",
       "avaliacao": "4.7",
-      "vendas": 293,
-      "categoria": "Games"
+      "vendas": 2924,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "58251446697",
+      "nome": "Calça Wide Leg Jeans Feminina Black Marmorizada Cós Alto 100% Algodão Premium SOBRETINTO CARAMELO SUJINHA",
+      "preco": "46.36",
+      "preco_maximo": "79.9",
+      "desconto": 54,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mu2k4m75s3y84d",
+      "link": "https://s.shopee.com.br/1W1lfzHe45",
+      "loja": "PREMIUM JEANS GO",
+      "avaliacao": "4.8",
+      "vendas": 5999,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "22099059804",
+      "nome": "Calça Feminina Flare Pantalona Bege Jeans Premium Empina Bumbum Boca de Sino Cos Alto Com Elastano",
+      "preco": "59.9",
+      "preco_maximo": "139.99",
+      "desconto": 57,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfytdcdv09ona9",
+      "link": "https://s.shopee.com.br/115V54JY54",
+      "loja": "Mark Jeans Wear",
+      "avaliacao": "4.8",
+      "vendas": 4807,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "51854991177",
+      "nome": "Colete Alfaiataria Feminino Elegante Tendencia Botões Forrado Blusa Feminina Estilosa",
+      "preco": "26.9",
+      "preco_maximo": "35",
+      "desconto": 62,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mvuyz77k5af69c",
+      "link": "https://s.shopee.com.br/1qebho2TNW",
+      "loja": "CECILOOK",
+      "avaliacao": "4.9",
+      "vendas": 2772,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "58255239538",
+      "nome": "Chinelo BABUCHE PLATAFORMA ALTA NUVEM MACIA 100 % DECORADA COM BÓTONS PINGENTES EM ABS CONFORTÁVELSandália Confortável",
+      "preco": "36.99",
+      "preco_maximo": "36.99",
+      "desconto": 54,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81zu9-mkpc3fgyf0u9e5",
+      "link": "https://s.shopee.com.br/Lpnv2hIuQ",
+      "loja": "X&M Variedades",
+      "avaliacao": "4.9",
+      "vendas": 4655,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "23295067569",
+      "nome": "Sandalia Rasteirinha Feminina Glitter X Cruzada Chinelo Slide Confortável Casual Leve Moda Verão",
+      "preco": "39.95",
+      "preco_maximo": "39.95",
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqgm5w9cn4001e",
+      "link": "https://s.shopee.com.br/W9EUA3vmP",
+      "loja": "Pe na areia 2023",
+      "avaliacao": "4.7",
+      "vendas": 9195,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "23193518683",
+      "nome": "Bermuda Modeladora Anágua Cinta Short Feminino Modelador Alta Compressão Reduz Medidas pos parto",
+      "preco": "20.99",
+      "preco_maximo": "25.99",
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m29x89by72l25f",
+      "link": "https://s.shopee.com.br/7pvoqq1Ys6",
+      "loja": "NM LINGERIE",
+      "avaliacao": "4.7",
+      "vendas": 9686,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "23998674205",
+      "nome": "Jaqueta De Couro Feminina Com Ziper Inverno Elegante Envio Imediato",
+      "preco": "34.98",
+      "preco_maximo": "49.99",
+      "desconto": 63,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mduk7nd2y1vk02",
+      "link": "https://s.shopee.com.br/1gLBVV36iV",
+      "loja": "Fitout",
+      "avaliacao": "4.8",
+      "vendas": 2749,
+      "categoria": "Moda feminina"
     }
   ]
 }
