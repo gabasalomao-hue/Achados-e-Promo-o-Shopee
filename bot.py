@@ -15,8 +15,8 @@ APP_SECRET = os.getenv("SHOPEE_APP_SECRET", "").strip()
 ARQUIVO_OFERTAS = "ofertas_prontas.txt"
 ARQUIVO_JSON = "ofertas.json"
 HISTORICO = "produtos_ja_exibidos.json"
-LIMITE_CATALOGO = 30
-LIMITE_POR_CATEGORIA = 6
+LIMITE_CATALOGO = 40
+LIMITE_POR_CATEGORIA = 8
 
 QUERY = """
 query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: Int, $limit: Int) {
@@ -49,12 +49,18 @@ BUSCAS = {
     "Alimentos": ["doces", "snacks", "chocolate"],
     "Casa": ["utensilios de cozinha", "decoracao casa", "organizacao casa"],
     "Pets": ["produtos para pets", "brinquedo cachorro", "cama pet"],
-    "Moda": [
+    "Moda masculina": [
         "roupas masculinas", "camisetas masculinas", "calcas jeans masculinas",
-        "bermudas masculinas", "roupas femininas", "vestidos femininos",
-        "blusas femininas", "conjuntos femininos", "moda intima", "pijamas",
-        "roupas infantis", "tenis casual", "sandalias", "jaquetas e casacos",
-        "shorts femininos", "camisas masculinas", "roupas de academia",
+        "bermudas masculinas", "camisas masculinas", "tenis masculino",
+        "jaquetas masculinas", "roupas masculinas promocao", "shorts masculinos",
+        "moletons masculinos", "cuecas masculinas", "moda masculina casual",
+    ],
+    "Moda feminina": [
+        "roupas femininas", "vestidos femininos", "blusas femininas",
+        "conjuntos femininos", "shorts femininos", "saias femininas",
+        "calcas femininas", "tenis feminino", "sandalias femininas",
+        "jaquetas femininas", "moda intima feminina", "pijamas femininos",
+        "moda feminina promocao", "bolsas femininas",
     ],
     "Fitness": ["fitness", "academia", "garrafa esportiva"],
     "Games": ["games", "controle videogame", "acessorios gamer"],
@@ -203,7 +209,16 @@ def main():
 
     escolhidos = []
     contagem = {cat: 0 for cat in por_categoria}
-    categorias_ordenadas = sorted(por_categoria)
+
+    # Reserva espaço para moda masculina e feminina antes de distribuir
+    # as demais categorias, evitando que beleza/tecnologia dominem o catálogo.
+    for cat in ("Moda masculina", "Moda feminina"):
+        for oferta in por_categoria.get(cat, [])[:8]:
+            escolhidos.append(oferta)
+            contagem[cat] += 1
+
+    categorias_ordenadas = sorted(c for c in por_categoria
+                                  if c not in ("Moda masculina", "Moda feminina"))
     rodada = 0
     while len(escolhidos) < LIMITE_CATALOGO:
         adicionou = False
