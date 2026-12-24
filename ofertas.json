@@ -1,14 +1,23 @@
 {
-  "atualizado_em": "2026-12-24T19:38:36.250814+00:00",
+  "atualizado_em": "2026-12-24T20:21:02.145384+00:00",
   "total": 6,
   "categorias": [
-    "Casa",
     "Moda feminina"
   ],
   "buscas_consultadas": [
     {
       "categoria": "Skincare",
       "termo": "protetor solar facial",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Skincare",
+      "termo": "serum facial",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Maquiagem",
+      "termo": "maquiagem",
       "quantidade": 20
     },
     {
@@ -32,6 +41,11 @@
       "quantidade": 20
     },
     {
+      "categoria": "Eletrônicos",
+      "termo": "carregador",
+      "quantidade": 20
+    },
+    {
       "categoria": "Brinquedos",
       "termo": "brinquedos",
       "quantidade": 20
@@ -48,32 +62,12 @@
     },
     {
       "categoria": "Acessórios",
-      "termo": "bolsa feminina",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Acessórios",
       "termo": "relogio",
       "quantidade": 20
     },
     {
       "categoria": "Alimentos",
       "termo": "doces",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Alimentos",
-      "termo": "snacks",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Alimentos",
-      "termo": "chocolate",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Casa",
-      "termo": "utensilios de cozinha",
       "quantidade": 20
     },
     {
@@ -103,11 +97,6 @@
     },
     {
       "categoria": "Moda masculina",
-      "termo": "roupas masculinas",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda masculina",
       "termo": "calcas jeans masculinas",
       "quantidade": 20
     },
@@ -128,12 +117,12 @@
     },
     {
       "categoria": "Moda masculina",
-      "termo": "jaquetas masculinas",
+      "termo": "roupas masculinas promocao",
       "quantidade": 20
     },
     {
       "categoria": "Moda masculina",
-      "termo": "roupas masculinas promocao",
+      "termo": "shorts masculinos",
       "quantidade": 20
     },
     {
@@ -147,18 +136,8 @@
       "quantidade": 20
     },
     {
-      "categoria": "Moda masculina",
-      "termo": "moda masculina casual",
-      "quantidade": 20
-    },
-    {
       "categoria": "Moda feminina",
       "termo": "roupas femininas",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda feminina",
-      "termo": "vestidos femininos",
       "quantidade": 20
     },
     {
@@ -169,6 +148,11 @@
     {
       "categoria": "Moda feminina",
       "termo": "conjuntos femininos",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
+      "termo": "shorts femininos",
       "quantidade": 20
     },
     {
@@ -188,6 +172,16 @@
     },
     {
       "categoria": "Moda feminina",
+      "termo": "sandalias femininas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
+      "termo": "jaquetas femininas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
       "termo": "moda intima feminina",
       "quantidade": 20
     },
@@ -199,6 +193,11 @@
     {
       "categoria": "Moda feminina",
       "termo": "moda feminina promocao",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda feminina",
+      "termo": "bolsas femininas",
       "quantidade": 20
     },
     {
@@ -218,11 +217,6 @@
     },
     {
       "categoria": "Games",
-      "termo": "games",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Games",
       "termo": "controle videogame",
       "quantidade": 20
     },
@@ -233,12 +227,12 @@
     },
     {
       "categoria": "Papelaria",
-      "termo": "material escolar",
+      "termo": "papelaria",
       "quantidade": 20
     },
     {
       "categoria": "Papelaria",
-      "termo": "canetas",
+      "termo": "material escolar",
       "quantidade": 20
     },
     {
@@ -253,100 +247,100 @@
     },
     {
       "categoria": "Automotivo",
-      "termo": "acessorios automotivos",
+      "termo": "organizadores carro",
       "quantidade": 20
     }
   ],
   "avisos_busca": [
     "Skincare/skincare: Erro da API Shopee na busca 'skincare' após 3 tentativas: error [10000]: System Error",
-    "Skincare/serum facial: Erro da API Shopee na busca 'serum facial' após 3 tentativas: error [10000]: System Error",
-    "Maquiagem/maquiagem: Erro da API Shopee na busca 'maquiagem' após 3 tentativas: error [10000]: System Error",
-    "Eletrônicos/carregador: Erro da API Shopee na busca 'carregador' após 3 tentativas: error [10000]: System Error",
     "Brinquedos/lego brinquedo: Erro da API Shopee na busca 'lego brinquedo' após 3 tentativas: error [10000]: System Error",
+    "Acessórios/bolsa feminina: Erro da API Shopee na busca 'bolsa feminina' após 3 tentativas: error [10000]: System Error",
+    "Alimentos/snacks: Erro da API Shopee na busca 'snacks' após 3 tentativas: error [10000]: System Error",
+    "Alimentos/chocolate: Erro da API Shopee na busca 'chocolate' após 3 tentativas: error [10000]: System Error",
+    "Casa/utensilios de cozinha: Erro da API Shopee na busca 'utensilios de cozinha' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/roupas masculinas: Erro da API Shopee na busca 'roupas masculinas' após 3 tentativas: error [10000]: System Error",
     "Moda masculina/camisetas masculinas: Erro da API Shopee na busca 'camisetas masculinas' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/shorts masculinos: Erro da API Shopee na busca 'shorts masculinos' após 3 tentativas: error [10000]: System Error",
-    "Moda feminina/shorts femininos: Erro da API Shopee na busca 'shorts femininos' após 3 tentativas: error [10000]: System Error",
-    "Moda feminina/sandalias femininas: Erro da API Shopee na busca 'sandalias femininas' após 3 tentativas: error [10000]: System Error",
-    "Moda feminina/jaquetas femininas: Erro da API Shopee na busca 'jaquetas femininas' após 3 tentativas: error [10000]: System Error"
+    "Moda masculina/jaquetas masculinas: Erro da API Shopee na busca 'jaquetas masculinas' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/moda masculina casual: Erro da API Shopee na busca 'moda masculina casual' após 3 tentativas: error [10000]: System Error"
   ],
   "produtos": [
     {
-      "id": "23394229722",
-      "nome": "Conjunto Feminino Cropped Frente Única e Saia Curta Malha Crepe Tendência Moda Gringa Paty Blogueira Verão",
-      "preco": "36.9",
-      "preco_maximo": "43.9",
+      "id": "23994148200",
+      "nome": "Shorts Modelador Levanta Bumbum Afina Cintura Modeladora Empina Diminui Medidas Super Confortável Premium",
+      "preco": "34.9",
+      "preco_maximo": "109.9",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcanz2hnp04gaf",
-      "link": "https://s.shopee.com.br/2qX9Su8iAR",
-      "loja": "R.R FASHION",
-      "avaliacao": "4.8",
-      "vendas": 1515,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "22099308799",
-      "nome": "Macaquinho  Envio Rápido manga flare morcego moda verão e anúncio felina Promoção aleatório",
-      "preco": "37.99",
-      "preco_maximo": "37.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m2-mu4ts3121b0jd6",
-      "link": "https://s.shopee.com.br/1W1lsSDms3",
-      "loja": "Tua moda Brasil ",
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rasn-mb5k24gqhs77f9",
+      "link": "https://s.shopee.com.br/1gLC4hJAVo",
+      "loja": "dmvendastop",
       "avaliacao": "4.5",
-      "vendas": 2752,
+      "vendas": 3855,
       "categoria": "Moda feminina"
     },
     {
-      "id": "58268525064",
-      "nome": "SAIA LONGA ALFAIATARIA FIT E FLARE FEMININA MODA EVANGÉLICA CRISTÃ CINTURA ALTA FENDA FECHADA",
-      "preco": "27.9",
-      "preco_maximo": "45.9",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m5-mtbop3222ubm76",
-      "link": "https://s.shopee.com.br/8AYfoeG0gm",
-      "loja": "Closett de Mulher",
+      "id": "20168639262",
+      "nome": "casaco bleizer feminino LONGO máx p m g gg sobretudo",
+      "preco": "27",
+      "preco_maximo": "33.3",
+      "desconto": 10,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820lp-mtqwaosxk4ch2c",
+      "link": "https://s.shopee.com.br/2qX9SsV6go",
+      "loja": "Modas lobizz",
       "avaliacao": "4.7",
-      "vendas": 1601,
+      "vendas": 1112,
       "categoria": "Moda feminina"
     },
     {
-      "id": "22410204340",
-      "nome": "Vestido QUEIMA DE ESTOQUE! Envio Rápido casual mais vendidos  fenda lateral MIDI de bolso  moda feminina  verão  tubinho",
-      "preco": "29.99",
-      "preco_maximo": "37.99",
+      "id": "18270717537",
+      "nome": "Blazer /Femenino/ Neopreme casaco CURTO PLUS  SIZE  M/G/GG/G1/G2/G3",
+      "preco": "32",
+      "preco_maximo": "39",
+      "desconto": 10,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-lg2nyyzzxn4610",
+      "link": "https://s.shopee.com.br/6VQRpcH9Fg",
+      "loja": "Modas lobizz",
+      "avaliacao": "4.8",
+      "vendas": 749,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "22393987290",
+      "nome": "Blazer social feminino G1-G3 com detalhes laterais franzidos em neoprene pesado Cores com babado",
+      "preco": "29.9",
+      "preco_maximo": "56",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820l4-mvcnz881ux35db",
-      "link": "https://s.shopee.com.br/1qecGyo4U9",
-      "loja": "HFL  BRASIL",
-      "avaliacao": "4.5",
-      "vendas": 1967,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfg0-m9srquvokm522f",
+      "link": "https://s.shopee.com.br/6q3IEEFsZi",
+      "loja": "FEELING FASHION",
+      "avaliacao": "4.8",
+      "vendas": 836,
       "categoria": "Moda feminina"
     },
     {
-      "id": "58266785407",
-      "nome": "Vestido Infantil Feminino para Festa Aniversário Princesa Elegante promoção",
-      "preco": "70.99",
-      "preco_maximo": "72.99",
+      "id": "22494633733",
+      "nome": "Jaqueta Jeans Feminina Manga Longa Denim Linha Premium",
+      "preco": "59.89",
+      "preco_maximo": "74.89",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-ms96z8lojz0ne1",
-      "link": "https://s.shopee.com.br/4LLxFf307o",
-      "loja": "modas.isa",
-      "avaliacao": "5",
-      "vendas": 338,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg792sp2g54we0",
+      "link": "https://s.shopee.com.br/7pvpQ4C4Xo",
+      "loja": "Topfashionjeans",
+      "avaliacao": "4.8",
+      "vendas": 525,
       "categoria": "Moda feminina"
     },
     {
-      "id": "21997150349",
-      "nome": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
-      "preco": "12.49",
-      "preco_maximo": "16.99",
-      "desconto": 82,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk35l9kuakg158",
-      "link": "https://s.shopee.com.br/5frLuHQ5nM",
-      "loja": "MVO COMÉRCIO DE VARIEDADES",
-      "avaliacao": "4.6",
-      "vendas": 8382,
-      "categoria": "Casa"
+      "id": "58253492412",
+      "nome": "Blusa Manga Longa Feminina moda fitness modeladora  yoga casaco academia proteção",
+      "preco": "39.47",
+      "preco_maximo": "54.47",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mvyz2vb4uxabc9",
+      "link": "https://s.shopee.com.br/7Ag8cqEbtk",
+      "loja": "Casa Sinatra",
+      "avaliacao": "4.4",
+      "vendas": 750,
+      "categoria": "Moda feminina"
     }
   ]
 }
