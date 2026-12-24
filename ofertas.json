@@ -1,28 +1,14 @@
 {
-  "atualizado_em": "2026-12-24T18:55:04.168857+00:00",
-  "total": 8,
+  "atualizado_em": "2026-12-24T19:38:36.250814+00:00",
+  "total": 6,
   "categorias": [
+    "Casa",
     "Moda feminina"
   ],
   "buscas_consultadas": [
     {
       "categoria": "Skincare",
-      "termo": "skincare",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Skincare",
       "termo": "protetor solar facial",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Skincare",
-      "termo": "serum facial",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Maquiagem",
-      "termo": "maquiagem",
       "quantidade": 20
     },
     {
@@ -42,7 +28,7 @@
     },
     {
       "categoria": "Eletrônicos",
-      "termo": "carregador",
+      "termo": "fone bluetooth",
       "quantidade": 20
     },
     {
@@ -106,18 +92,28 @@
       "quantidade": 20
     },
     {
+      "categoria": "Pets",
+      "termo": "brinquedo cachorro",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Pets",
+      "termo": "cama pet",
+      "quantidade": 20
+    },
+    {
       "categoria": "Moda masculina",
       "termo": "roupas masculinas",
       "quantidade": 20
     },
     {
       "categoria": "Moda masculina",
-      "termo": "camisetas masculinas",
+      "termo": "calcas jeans masculinas",
       "quantidade": 20
     },
     {
       "categoria": "Moda masculina",
-      "termo": "calcas jeans masculinas",
+      "termo": "bermudas masculinas",
       "quantidade": 20
     },
     {
@@ -137,7 +133,7 @@
     },
     {
       "categoria": "Moda masculina",
-      "termo": "shorts masculinos",
+      "termo": "roupas masculinas promocao",
       "quantidade": 20
     },
     {
@@ -192,11 +188,6 @@
     },
     {
       "categoria": "Moda feminina",
-      "termo": "sandalias femininas",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda feminina",
       "termo": "moda intima feminina",
       "quantidade": 20
     },
@@ -208,11 +199,6 @@
     {
       "categoria": "Moda feminina",
       "termo": "moda feminina promocao",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda feminina",
-      "termo": "bolsas femininas",
       "quantidade": 20
     },
     {
@@ -232,17 +218,17 @@
     },
     {
       "categoria": "Games",
+      "termo": "games",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Games",
       "termo": "controle videogame",
       "quantidade": 20
     },
     {
       "categoria": "Games",
       "termo": "acessorios gamer",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Papelaria",
-      "termo": "papelaria",
       "quantidade": 20
     },
     {
@@ -269,128 +255,98 @@
       "categoria": "Automotivo",
       "termo": "acessorios automotivos",
       "quantidade": 20
-    },
-    {
-      "categoria": "Automotivo",
-      "termo": "organizadores carro",
-      "quantidade": 20
     }
   ],
   "avisos_busca": [
-    "Eletrônicos/fone bluetooth: Erro da API Shopee na busca 'fone bluetooth' após 3 tentativas: error [10000]: System Error",
+    "Skincare/skincare: Erro da API Shopee na busca 'skincare' após 3 tentativas: error [10000]: System Error",
+    "Skincare/serum facial: Erro da API Shopee na busca 'serum facial' após 3 tentativas: error [10000]: System Error",
+    "Maquiagem/maquiagem: Erro da API Shopee na busca 'maquiagem' após 3 tentativas: error [10000]: System Error",
+    "Eletrônicos/carregador: Erro da API Shopee na busca 'carregador' após 3 tentativas: error [10000]: System Error",
     "Brinquedos/lego brinquedo: Erro da API Shopee na busca 'lego brinquedo' após 3 tentativas: error [10000]: System Error",
-    "Pets/brinquedo cachorro: Erro da API Shopee na busca 'brinquedo cachorro' após 3 tentativas: error [10000]: System Error",
-    "Pets/cama pet: Erro da API Shopee na busca 'cama pet' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/bermudas masculinas: Erro da API Shopee na busca 'bermudas masculinas' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/roupas masculinas promocao: Erro da API Shopee na busca 'roupas masculinas promocao' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/camisetas masculinas: Erro da API Shopee na busca 'camisetas masculinas' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/shorts masculinos: Erro da API Shopee na busca 'shorts masculinos' após 3 tentativas: error [10000]: System Error",
     "Moda feminina/shorts femininos: Erro da API Shopee na busca 'shorts femininos' após 3 tentativas: error [10000]: System Error",
-    "Moda feminina/jaquetas femininas: Erro da API Shopee na busca 'jaquetas femininas' após 3 tentativas: error [10000]: System Error",
-    "Games/games: Erro da API Shopee na busca 'games' após 3 tentativas: error [10000]: System Error"
+    "Moda feminina/sandalias femininas: Erro da API Shopee na busca 'sandalias femininas' após 3 tentativas: error [10000]: System Error",
+    "Moda feminina/jaquetas femininas: Erro da API Shopee na busca 'jaquetas femininas' após 3 tentativas: error [10000]: System Error"
   ],
   "produtos": [
     {
-      "id": "58268554750",
-      "nome": "SAIA RODADA LONGA FEMININA ALFAIATARIA MODA EVANGÉLICA CASUAL BÁSICA INVERNO CINTURA ALTA ELEGANTE GODÊ OXFORD",
-      "preco": "34.9",
+      "id": "23394229722",
+      "nome": "Conjunto Feminino Cropped Frente Única e Saia Curta Malha Crepe Tendência Moda Gringa Paty Blogueira Verão",
+      "preco": "36.9",
       "preco_maximo": "43.9",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m1-mtd62gz81gxvb2",
-      "link": "https://s.shopee.com.br/1qecH0e7Xi",
-      "loja": "Closett de Mulher",
-      "avaliacao": "4.9",
-      "vendas": 2627,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcanz2hnp04gaf",
+      "link": "https://s.shopee.com.br/2qX9Su8iAR",
+      "loja": "R.R FASHION",
+      "avaliacao": "4.8",
+      "vendas": 1515,
       "categoria": "Moda feminina"
     },
     {
-      "id": "23594649290",
-      "nome": "Saia Longuete Feminina em Cetim - Xinnix 7108",
-      "preco": "52.99",
-      "preco_maximo": "52.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mx1jts8q251f91",
-      "link": "https://s.shopee.com.br/1W1lsOfODc",
-      "loja": "XIN&NIX",
-      "avaliacao": "4.9",
-      "vendas": 2181,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "22499663951",
-      "nome": "Vestido mais vendido tecido confortavel Envio Rápido com Laço casual Mid fenda lateral moda feminina verão",
-      "preco": "39.99",
-      "preco_maximo": "44.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820ln-mwrwvo89mg3k7f",
-      "link": "https://s.shopee.com.br/2BHSfamnoB",
-      "loja": "Tua moda Brasil ",
-      "avaliacao": "4.7",
-      "vendas": 2690,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "12289904345",
-      "nome": "vestido envio rápido mais vendidos midi casual moda feminina festa de bolso e fenda lateral e vestido plus size canelado",
-      "preco": "27.99",
+      "id": "22099308799",
+      "nome": "Macaquinho  Envio Rápido manga flare morcego moda verão e anúncio felina Promoção aleatório",
+      "preco": "37.99",
       "preco_maximo": "37.99",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134201-820mh-mvcnv8uglr0g8e",
-      "link": "https://s.shopee.com.br/1LiLg3pyV4",
-      "loja": "AIK VAREJO",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m2-mu4ts3121b0jd6",
+      "link": "https://s.shopee.com.br/1W1lsSDms3",
+      "loja": "Tua moda Brasil ",
       "avaliacao": "4.5",
-      "vendas": 3596,
+      "vendas": 2752,
       "categoria": "Moda feminina"
     },
     {
-      "id": "14993873628",
-      "nome": "Saia De Tule Infantil / Bebê E Tutu Adulto Lisa Colorida 30cm E 40cm Festa Fantasia Cosplay Halloween Carnaval",
-      "preco": "15.9",
-      "preco_maximo": "21.9",
+      "id": "58268525064",
+      "nome": "SAIA LONGA ALFAIATARIA FIT E FLARE FEMININA MODA EVANGÉLICA CRISTÃ CINTURA ALTA FENDA FECHADA",
+      "preco": "27.9",
+      "preco_maximo": "45.9",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mpk77ay1jzlva2",
-      "link": "https://s.shopee.com.br/2VuJ4EbaBm",
-      "loja": "Fest C&W 19",
-      "avaliacao": "4.9",
-      "vendas": 1445,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "22598355481",
-      "nome": "Tenis feminino Casual Sapatenis Branco Leve Confortável Dia a Dia",
-      "preco": "31.9",
-      "preco_maximo": "31.9",
-      "desconto": 3,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-msbisi8l3ldx89",
-      "link": "https://s.shopee.com.br/8Ks60y2BRe",
-      "loja": "Aranda Shoes",
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m5-mtbop3222ubm76",
+      "link": "https://s.shopee.com.br/8AYfoeG0gm",
+      "loja": "Closett de Mulher",
       "avaliacao": "4.7",
-      "vendas": 1711,
+      "vendas": 1601,
       "categoria": "Moda feminina"
     },
     {
-      "id": "58256967580",
-      "nome": "SAIA RODADA LONGA FEMININA ALFAIATARIA MODA EVANGÉLICA CASUAL BÁSICA INVERNO CINTURA ALTA ELEGANTE TENDÊNCIA",
-      "preco": "36.9",
-      "preco_maximo": "42.9",
+      "id": "22410204340",
+      "nome": "Vestido QUEIMA DE ESTOQUE! Envio Rápido casual mais vendidos  fenda lateral MIDI de bolso  moda feminina  verão  tubinho",
+      "preco": "29.99",
+      "preco_maximo": "37.99",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mlurvjb0uy2s16",
-      "link": "https://s.shopee.com.br/9ARD0UCCew",
-      "loja": "Ateliê do Brás",
-      "avaliacao": "4.8",
-      "vendas": 1576,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820l4-mvcnz881ux35db",
+      "link": "https://s.shopee.com.br/1qecGyo4U9",
+      "loja": "HFL  BRASIL",
+      "avaliacao": "4.5",
+      "vendas": 1967,
       "categoria": "Moda feminina"
     },
     {
-      "id": "58210541060",
-      "nome": "Pijama Feminino Americano Longo Estampado Conjunto Manga Curta Calça Longa Pós Cirurgico Amamentação Pijamas Doce Sonhar",
-      "preco": "38.9",
-      "preco_maximo": "43.9",
+      "id": "58266785407",
+      "nome": "Vestido Infantil Feminino para Festa Aniversário Princesa Elegante promoção",
+      "preco": "70.99",
+      "preco_maximo": "72.99",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mw8ygj0kzg1vb7",
-      "link": "https://s.shopee.com.br/3B9zrVl1zj",
-      "loja": "Pijamas Doce Sonhar",
-      "avaliacao": "4.9",
-      "vendas": 1275,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-ms96z8lojz0ne1",
+      "link": "https://s.shopee.com.br/4LLxFf307o",
+      "loja": "modas.isa",
+      "avaliacao": "5",
+      "vendas": 338,
       "categoria": "Moda feminina"
+    },
+    {
+      "id": "21997150349",
+      "nome": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
+      "preco": "12.49",
+      "preco_maximo": "16.99",
+      "desconto": 82,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk35l9kuakg158",
+      "link": "https://s.shopee.com.br/5frLuHQ5nM",
+      "loja": "MVO COMÉRCIO DE VARIEDADES",
+      "avaliacao": "4.6",
+      "vendas": 8382,
+      "categoria": "Casa"
     }
   ]
 }
