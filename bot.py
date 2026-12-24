@@ -16,7 +16,7 @@ ARQUIVO_OFERTAS = "ofertas_prontas.txt"
 ARQUIVO_JSON = "ofertas.json"
 HISTORICO = "produtos_ja_exibidos.json"
 LIMITE_CATALOGO = 40
-LIMITE_POR_CATEGORIA = 8
+LIMITE_POR_CATEGORIA = 4
 
 QUERY = """
 query ProductOfferV2($keyword: String, $listType: Int, $sortType: Int, $page: Int, $limit: Int) {
