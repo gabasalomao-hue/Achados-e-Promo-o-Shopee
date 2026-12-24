@@ -1,11 +1,20 @@
 {
-  "atualizado_em": "2026-12-24T17:25:03.514825+00:00",
-  "total": 9,
+  "atualizado_em": "2026-12-24T18:06:07.416394+00:00",
+  "total": 8,
   "categorias": [
-    "Games",
     "Moda feminina"
   ],
   "buscas_consultadas": [
+    {
+      "categoria": "Skincare",
+      "termo": "skincare",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Skincare",
+      "termo": "protetor solar facial",
+      "quantidade": 20
+    },
     {
       "categoria": "Skincare",
       "termo": "serum facial",
@@ -24,6 +33,11 @@
     {
       "categoria": "Maquiagem",
       "termo": "paleta de sombras",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Eletrônicos",
+      "termo": "eletronicos",
       "quantidade": 20
     },
     {
@@ -62,8 +76,8 @@
       "quantidade": 20
     },
     {
-      "categoria": "Acessórios",
-      "termo": "relogio",
+      "categoria": "Alimentos",
+      "termo": "doces",
       "quantidade": 20
     },
     {
@@ -83,11 +97,6 @@
     },
     {
       "categoria": "Casa",
-      "termo": "decoracao casa",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Casa",
       "termo": "organizacao casa",
       "quantidade": 20
     },
@@ -98,22 +107,22 @@
     },
     {
       "categoria": "Pets",
-      "termo": "brinquedo cachorro",
+      "termo": "cama pet",
       "quantidade": 20
     },
     {
       "categoria": "Moda masculina",
-      "termo": "roupas masculinas",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda masculina",
-      "termo": "calcas jeans masculinas",
+      "termo": "bermudas masculinas",
       "quantidade": 20
     },
     {
       "categoria": "Moda masculina",
       "termo": "camisas masculinas",
+      "quantidade": 20
+    },
+    {
+      "categoria": "Moda masculina",
+      "termo": "tenis masculino",
       "quantidade": 20
     },
     {
@@ -133,17 +142,7 @@
     },
     {
       "categoria": "Moda masculina",
-      "termo": "cuecas masculinas",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda masculina",
-      "termo": "moda masculina casual",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda feminina",
-      "termo": "roupas femininas",
+      "termo": "moletons masculinos",
       "quantidade": 20
     },
     {
@@ -153,17 +152,7 @@
     },
     {
       "categoria": "Moda feminina",
-      "termo": "blusas femininas",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda feminina",
-      "termo": "conjuntos femininos",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda feminina",
-      "termo": "saias femininas",
+      "termo": "shorts femininos",
       "quantidade": 20
     },
     {
@@ -178,12 +167,7 @@
     },
     {
       "categoria": "Moda feminina",
-      "termo": "sandalias femininas",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Moda feminina",
-      "termo": "moda intima feminina",
+      "termo": "jaquetas femininas",
       "quantidade": 20
     },
     {
@@ -237,155 +221,132 @@
       "quantidade": 20
     },
     {
-      "categoria": "Papelaria",
-      "termo": "canetas",
-      "quantidade": 20
-    },
-    {
       "categoria": "Bebês",
       "termo": "produtos para bebe",
       "quantidade": 20
     },
     {
-      "categoria": "Automotivo",
-      "termo": "acessorios automotivos",
-      "quantidade": 20
-    },
-    {
-      "categoria": "Automotivo",
-      "termo": "organizadores carro",
+      "categoria": "Bebês",
+      "termo": "brinquedo bebe",
       "quantidade": 20
     }
   ],
   "avisos_busca": [
-    "Skincare/skincare: Erro da API Shopee na busca 'skincare' após 3 tentativas: error [10000]: System Error",
-    "Skincare/protetor solar facial: Erro da API Shopee na busca 'protetor solar facial' após 3 tentativas: error [10000]: System Error",
-    "Eletrônicos/eletronicos: Erro da API Shopee na busca 'eletronicos' após 3 tentativas: error [10000]: System Error",
-    "Alimentos/doces: Erro da API Shopee na busca 'doces' após 3 tentativas: error [10000]: System Error",
-    "Pets/cama pet: Erro da API Shopee na busca 'cama pet' após 3 tentativas: error [10000]: System Error",
+    "Acessórios/relogio: Erro da API Shopee na busca 'relogio' após 3 tentativas: error [10000]: System Error",
+    "Casa/decoracao casa: Erro da API Shopee na busca 'decoracao casa' após 3 tentativas: error [10000]: System Error",
+    "Pets/brinquedo cachorro: Erro da API Shopee na busca 'brinquedo cachorro' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/roupas masculinas: Erro da API Shopee na busca 'roupas masculinas' após 3 tentativas: error [10000]: System Error",
     "Moda masculina/camisetas masculinas: Erro da API Shopee na busca 'camisetas masculinas' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/bermudas masculinas: Erro da API Shopee na busca 'bermudas masculinas' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/tenis masculino: Erro da API Shopee na busca 'tenis masculino' após 3 tentativas: error [10000]: System Error",
-    "Moda masculina/moletons masculinos: Erro da API Shopee na busca 'moletons masculinos' após 3 tentativas: error [10000]: System Error",
-    "Moda feminina/shorts femininos: Erro da API Shopee na busca 'shorts femininos' após 3 tentativas: error [10000]: System Error"
+    "Moda masculina/calcas jeans masculinas: Erro da API Shopee na busca 'calcas jeans masculinas' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/cuecas masculinas: Erro da API Shopee na busca 'cuecas masculinas' após 3 tentativas: error [10000]: System Error",
+    "Moda masculina/moda masculina casual: Erro da API Shopee na busca 'moda masculina casual' após 3 tentativas: error [10000]: System Error",
+    "Moda feminina/roupas femininas: Erro da API Shopee na busca 'roupas femininas' após 3 tentativas: error [10000]: System Error",
+    "Moda feminina/blusas femininas: Erro da API Shopee na busca 'blusas femininas' após 3 tentativas: error [10000]: System Error"
   ],
   "produtos": [
     {
-      "id": "40276461675",
-      "nome": "Vestido Feminino Midi Rodado Evangélico Detalhes de Botão Blazer Fake Casual Elegante Manga Bufante Malha Canelada",
-      "preco": "119.99",
-      "preco_maximo": "119.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjssnlzv2ux282",
-      "link": "https://s.shopee.com.br/1gLC4fohp6",
-      "loja": "Imperio Moda Oficial",
-      "avaliacao": "4.9",
-      "vendas": 5557,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "58220381792",
-      "nome": "Vestido Regata Feminino Liganete com Lastex na Cintura Estampado Soltinho com ou sem Babado",
-      "preco": "42.9",
-      "preco_maximo": "42.9",
-      "desconto": 22,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mu3uwis6jx1c1d",
-      "link": "https://s.shopee.com.br/3qPgeegSQb",
-      "loja": "JBN Confeccao",
-      "avaliacao": "4.6",
-      "vendas": 2425,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "23694368036",
-      "nome": "Short Saia Feminino Cintura Alta com Botão Tecido em Neoprene Moda Verão Festa Natal Réveillon 2026 Balada",
-      "preco": "37.1",
-      "preco_maximo": "37.1",
-      "desconto": 26,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7lzhwu2kuaf1",
-      "link": "https://s.shopee.com.br/3VmqG86AoV",
-      "loja": "Lizz Store",
-      "avaliacao": "4.8",
-      "vendas": 970,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "58218267023",
-      "nome": "Conjunto Feminino Body Tule + Short alfaiataria , Look Sensual Fashion para Festa e Balada",
-      "preco": "69.99",
-      "preco_maximo": "69.99",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mt7dsc0m4tfr4e",
-      "link": "https://s.shopee.com.br/3g6GSNBYS0",
-      "loja": "NEXT LOOK14",
-      "avaliacao": "4.8",
-      "vendas": 5194,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "13047203639",
-      "nome": "Sapatilha Infantil Bebê Menina Feminina Boneca Barato Promoção",
-      "preco": "45.9",
-      "preco_maximo": "45.9",
-      "desconto": 8,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-munpa0qmqpz598",
-      "link": "https://s.shopee.com.br/1gLC4lD9X2",
-      "loja": "VITINHA CALÇADOS",
-      "avaliacao": "4.9",
-      "vendas": 2119,
-      "categoria": "Moda feminina"
-    },
-    {
-      "id": "58211492434",
-      "nome": "conjunto Alfaiataria Feminino plus size G1/G2/G3 tecido premium entrega rapida",
+      "id": "58202584765",
+      "nome": "Kit 2 shorts femininos jeans com Lycra preto+marmorizado Ume Jeans Levanta Bumbum Pinça Verão Barato",
       "preco": "79.99",
       "preco_maximo": "79.99",
       "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-muig6l2vd8n424",
-      "link": "https://s.shopee.com.br/50be2okY3W",
-      "loja": "JHALUI MODAS",
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-miximmvgsef6bd",
+      "link": "https://s.shopee.com.br/3VmqG4CBn1",
+      "loja": "UMEJEANS",
       "avaliacao": "4.9",
-      "vendas": 3096,
+      "vendas": 4058,
       "categoria": "Moda feminina"
     },
     {
-      "id": "58258296035",
-      "nome": "CONJUNTO PATY FEMININO LUXO - SAIA COM CROPPED DE AMARRAÇÃO (PAULA)",
-      "preco": "35",
-      "preco_maximo": "35",
-      "desconto": 0,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-mmqe8ufqeark87",
-      "link": "https://s.shopee.com.br/8Ks60xFNLr",
-      "loja": "UseLunnaStore",
+      "id": "43372776953",
+      "nome": "Jaqueta Casaquinho Feminino com Ziper e Capuz Dryfit Academia Proteção Solar",
+      "preco": "35.9",
+      "preco_maximo": "35.9",
+      "desconto": 22,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcsn13577rb09",
+      "link": "https://s.shopee.com.br/30qZfBUTLp",
+      "loja": "KCS STORE ",
       "avaliacao": "4.8",
-      "vendas": 3564,
+      "vendas": 958,
       "categoria": "Moda feminina"
     },
     {
-      "id": "22996770162",
-      "nome": "Short Saia Feminino Bengaline Poliamida Premium Moda Verao Promoção",
-      "preco": "29.99",
-      "preco_maximo": "29.99",
-      "desconto": 14,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m52glny92nidd3",
-      "link": "https://s.shopee.com.br/4VfNRy2Mmr",
-      "loja": "Leva leve moda",
+      "id": "18498166919",
+      "nome": "Babydoll Renda Feminino Confortavél Suede Toque Algodão",
+      "preco": "26.9",
+      "preco_maximo": "26.9",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mt8p9pv6g8aq00",
+      "link": "https://s.shopee.com.br/4VfNRxfxHr",
+      "loja": "Clube dos Pijamas",
       "avaliacao": "4.9",
-      "vendas": 1121,
+      "vendas": 2674,
       "categoria": "Moda feminina"
     },
     {
-      "id": "22698436677",
-      "nome": "Kit 10 15 25 30 Controle VideoGame Tubete Acrilico Lembrancinha de Aniversário Baleiro e Decoração Festa Joystick",
-      "preco": "36.66",
-      "preco_maximo": "104",
-      "desconto": 17,
-      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztw-ml4beo7h16gwea",
-      "link": "https://s.shopee.com.br/9V44KVPflS",
-      "loja": "FlashFest",
-      "avaliacao": "5",
-      "vendas": 101,
-      "categoria": "Games"
+      "id": "23597279828",
+      "nome": "Pijama Hospitalar Cirúrgico Scrub Feminino Acinturado Varias Cores Tamanhos",
+      "preco": "49.49",
+      "preco_maximo": "55.49",
+      "desconto": 18,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rceo-m6fh2teiloic6e",
+      "link": "https://s.shopee.com.br/2gDjGamw0a",
+      "loja": "JR-CONFECÇÕES",
+      "avaliacao": "4.6",
+      "vendas": 1498,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "22398461312",
+      "nome": "Baby Doll Suede Bicolor 38 ao 52 Pijama Feminino Plus Size Conforto Verão",
+      "preco": "39.28",
+      "preco_maximo": "41.13",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-ms0mm0pa7bif3f",
+      "link": "https://s.shopee.com.br/2BHSffoq1Z",
+      "loja": "Bruna Moda Intima",
+      "avaliacao": "4.9",
+      "vendas": 2440,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "58254793445",
+      "nome": "Kit 2 Colete Alfaiataria Feminino Moda Elegante e Casual Botões Forrados",
+      "preco": "41.3",
+      "preco_maximo": "58.09",
+      "desconto": 20,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bc-mu79zvgbv3sx55",
+      "link": "https://s.shopee.com.br/3B9zrUTq0q",
+      "loja": "DONA BORCELLE",
+      "avaliacao": "4.6",
+      "vendas": 1108,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "22291994450",
+      "nome": "cardigan feminino casaco academia proteção uv casaquinho termico",
+      "preco": "27.99",
+      "preco_maximo": "27.99",
+      "desconto": 30,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mvg68pr0v3lv36",
+      "link": "https://s.shopee.com.br/60UBEhJ3Gd",
+      "loja": "78 STORE",
+      "avaliacao": "4.5",
+      "vendas": 623,
+      "categoria": "Moda feminina"
+    },
+    {
+      "id": "58262387784",
+      "nome": "Tênis O2x Feminino Esportivo Confortável Leve Treino Caminhada Fitness",
+      "preco": "99.9",
+      "preco_maximo": "99.9",
+      "desconto": 0,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mc-mo0j5ap2qi2p7f",
+      "link": "https://s.shopee.com.br/9ARD0Uz0kl",
+      "loja": ".ELITE SHOES",
+      "avaliacao": "4.9",
+      "vendas": 1835,
+      "categoria": "Moda feminina"
     }
   ]
 }
